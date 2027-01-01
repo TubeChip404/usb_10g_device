@@ -2,6 +2,8 @@
 
 A USB 3.2 Gen 2x1 device implemented in SystemVerilog / Verilog on a Kintex-7 `xc7k325tffg900-2`. SFP1 connects to the USB SuperSpeed differential pairs through an adapter board, using the on-chip GTXE2 transceivers — no external USB PHY or controller is needed. The GTX user interface is 80 bits wide, system logic runs at 125 MHz, and the Bulk user interface is 64 bits.
 
+![AX7325 test setup: FPGA board with the SuperSpeed adapter board and USB cable](docs/images/img.jpg)
+
 ## Current Version · Dual-Rate GTXE2
 
 The same firmware supports both 10 Gbps and 5 Gbps. After the LTSSM negotiates the link speed, the initialization state machine updates the divider, clock-and-data-recovery (CDR), and equalization parameters over DRP; when falling back to Gen 1, the corresponding configuration is reloaded. The default build is a Vendor Bulk loopback. `-Stream` is a standalone source/sink mirror, with the two directions tested in turn.
@@ -62,6 +64,9 @@ Both Vendor modes use `1D50:605A`, EP2 OUT `0x02`, and EP1 IN `0x81`. **Do not r
 1. **Check the hardware.** Connect the AX7325's SFP1 to a correctly wired SuperSpeed adapter board, and to a host port that supports 10 Gbps. C8/C7 must carry a 125 MHz low-jitter differential reference clock. If the reference clock source differs, verify the hardware and constraints first.
 2. **Pick a firmware.** Use `sim/stream_xc7k/usb_10g_device_xc7k_stream.bit` from the matching dual-rate firmware package to reproduce the measurements, or build from source as described below. The Git source package does not include bitstreams. In Vivado Hardware Manager, confirm the target is `xc7k325t` and run **Program Device**. A JTAG download drops the current USB session and only writes the volatile configuration RAM; it does not survive power-off.
 3. **Check enumeration.** Windows binds WinUSB to the Vendor device; LED1, LED2, and LED3 indicate U0, Configured, and Gen 2 respectively. You can verify the negotiated result via USBView's `DeviceIsOperatingAtSuperSpeedPlusOrHigher` rather than the device name or `bcdUSB` alone.
+
+   ![USBView enumeration: DeviceIsOperatingAtSuperSpeedPlusOrHigher is yes at 10 Gbps (CDC-ACM mode, 1D50:605C)](docs/images/emu.jpg)
+
 4. **Pick one command group below per image.** Run from the project root, Windows Python 3.10; the WinUSB tests need only the standard library.
 
 ### Dual-Rate Unidirectional Stability Test
