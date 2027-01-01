@@ -1,0 +1,5 @@
+﻿# Start of session at: Wed Dec 30 14:46:03 2026
+TARGET localhost:3121/xilinx_tcf/Digilent/<cable> DEVICE xc7k325t_0 PART xc7k325t IMAGE <project>/sim/g1_tune/sim/stream_xc7k/usb_10g_device_xc7k_stream128.bit
+INFO: [Labtools 27-3164] End of startup status: HIGH
+PROGRAMMED <project>/sim/g1_tune/sim/stream_xc7k/usb_10g_device_xc7k_stream128.bit
+SHA256 8591F64C69DC80409F0D66ED2C3C7DDFB204D803A8C63E33009FD6C379ABF2D1

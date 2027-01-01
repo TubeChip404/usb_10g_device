@@ -1,0 +1,7 @@
+Opened WinUSB: \\?\usb#vid_1d50&pid_605a#0001#{3754423c-4691-4c8d-933b-4b5a0ca557a3} (speed=WinUSB code=3; check hub or LTSSM for negotiated rate)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS]   64 KB q= 8: 127.99 MB/dir in 0.199 s -> 644.57 MB/s per dir (1289.14 MB/s bidir) (verified)
+[PASS]  256 KB q= 8: 255.85 MB/dir in 0.376 s -> 681.00 MB/s per dir (1362.00 MB/s bidir) (verified)
+[PASS]  512 KB q= 8: 511.71 MB/dir in 0.748 s -> 684.01 MB/s per dir (1368.02 MB/s bidir) (verified)
+[PASS] 1024 KB q= 8: 511.71 MB/dir in 0.738 s -> 693.45 MB/s per dir (1386.91 MB/s bidir) (verified)
+[PASS] 1024 KB q=16: 511.71 MB/dir in 0.737 s -> 693.90 MB/s per dir (1387.81 MB/s bidir) (verified)

@@ -1,0 +1,22 @@
+2026-12-30T16:18:26.530+08:00 Device/hub arrival (134430922875667793, 134428934707501904) continue-in31 True
+2026-12-30T16:18:26.531+08:00 USB\ROOT_HUB30\<root-hub> port 6 flags 0xf Gen 2
+2026-12-30T16:18:26.532+08:00 BEGIN part-01 verified GiB 0 expected {'IN': 0, 'OUT': 0}
+2026-12-30T16:18:26.552+08:00 USB\ROOT_HUB30\<root-hub> port 6 flags 0xf Gen 2
+2026-12-30T16:18:26.553+08:00 Starting beat indices {'IN': 0, 'OUT': 0}
+2026-12-30T16:18:26.553+08:00 1TiB 1 IN 8192 MiB q 8
+2026-12-30T16:18:36.228+08:00 VERIFIED IN 887.919 MB/s 0 1073743872
+2026-12-30T16:18:36.228+08:00 1TiB 2 OUT 8192 MiB q 8
+2026-12-30T16:18:37.764+08:00 FAILED OSError(31, 'completion failed at MiB 1216')
+2026-12-30T16:18:37.771+08:00 STOP segment part-01 total verified GiB 8 failures 1
+Traceback (most recent call last):
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 147, in main
+    failures = run(monitor, args.output, args.continue_in31)
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 124, in run
+    raise failure
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 99, in run
+    bench.exercise(monitor, data)
+  File "<project>\scripts\host_winusb_stability.py", line 132, in exercise
+    expected[side], seconds = stream.transfer(dev, side == 'IN', mib, queue, expected[side], body)
+  File "<project>\scripts\host_winusb_stream.py", line 92, in transfer
+    raise OSError(c.get_last_error(), f'completion failed at MiB {n}')
+OSError: [Errno 31] completion failed at MiB 1216

@@ -1,0 +1,6 @@
+﻿Stream SHA256 F4B5787045849684AFD6FA9F78ACDDE8D6C03C270C3D93185870840E35ECC80F
+# Start of session at: Wed Dec 30 19:01:16 2026
+INFO: [Labtools 27-3164] End of startup status: HIGH
+2026-12-30T19:01:33.167 port 6 vidpid=0000:0000 status=9 flags=0x0 arrival=missing hub=134428934707501904
+2026-12-30T19:01:46.675 port 6 vidpid=0000:0000 status=2 flags=0x1 arrival=missing hub=134428934707501904
+2026-12-30T19:01:52.274 port 6 vidpid=0000:0000 status=2 flags=0x1 arrival=missing hub=134428934707501904

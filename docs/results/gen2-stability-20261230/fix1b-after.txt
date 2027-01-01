@@ -1,0 +1,1 @@
+USB\VID_1D50&PID_605A\0001 hub=USB\ROOT_HUB30\<hub> port=6 flags=0xf Gen 2 arrival=134431075907239983

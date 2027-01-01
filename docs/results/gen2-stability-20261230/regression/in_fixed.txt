@@ -1,0 +1,15 @@
+
+****** xsim v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/retry/xsim_script.tcl
+# xsim {retry} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+SSP enumeration: LGOOD_15, both credit pools, PortCap, 42B BOS, address and configuration
+IN_RETRY PASS
+$finish called at time : 11040 ns : File "<project>/tb/tb_usb3_wide_bulk.sv" Line 589
+exit
+INFO: [Common 17-206] Exiting xsim at Wed Dec 30 20:00:42 2026...

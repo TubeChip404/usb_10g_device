@@ -1,0 +1,22 @@
+2026-12-30T19:52:38.797+08:00 Device/hub arrival (134431051540551701, 134428934707501904) continue-in31 False
+2026-12-30T19:52:38.797+08:00 USB\ROOT_HUB30\<hub> port 6 flags 0xf Gen 2
+2026-12-30T19:52:38.799+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 0 0 0 0 0 0 0 0
+2026-12-30T19:52:38.799+08:00 ACKs oldest first 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+2026-12-30T19:52:38.799+08:00 BEGIN part-01 verified GiB 0 expected {'IN': 0, 'OUT': 0}
+2026-12-30T19:52:38.821+08:00 USB\ROOT_HUB30\<hub> port 6 flags 0xf Gen 2
+2026-12-30T19:52:38.821+08:00 Starting beat indices {'IN': 0, 'OUT': 0}
+2026-12-30T19:52:38.821+08:00 1TiB 1 IN 8192 MiB q 8
+2026-12-30T19:52:40.537+08:00 FAILED OSError(31, 'completion failed at MiB 1452')
+2026-12-30T19:52:40.544+08:00 STOP segment part-01 total verified GiB 0 failures 1
+Traceback (most recent call last):
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 147, in main
+    failures = run(monitor, args.output, args.continue_in31)
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 124, in run
+    raise failure
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 99, in run
+    bench.exercise(monitor, data)
+  File "<project>\scripts\host_winusb_stability.py", line 132, in exercise
+    expected[side], seconds = stream.transfer(dev, side == 'IN', mib, queue, expected[side], body)
+  File "<project>\scripts\host_winusb_stream.py", line 92, in transfer
+    raise OSError(c.get_last_error(), f'completion failed at MiB {n}')
+OSError: [Errno 31] completion failed at MiB 1452

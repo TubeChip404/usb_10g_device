@@ -1,0 +1,3 @@
+start,diff,pre,post,side,MiB,MBps,retry,unexpected,collision,bad_hdr,rx_lbad,recovery,rx_err,idle,out,in
+2026-12-30T19:09:07.130+08:00,12,0,9,IN,512,888.327,555,0,0,4,29,0,0,0,0,67110912
+2026-12-30T19:09:07.737+08:00,12,0,9,OUT,512,838.065,0,0,0,4,66,0,0,0,67108864,67110912

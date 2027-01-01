@@ -1,0 +1,74 @@
+--- a/rtl/common/usb3_bulk_stream.sv
++++ b/rtl/common/usb3_bulk_stream.sv
+@@ -1,4 +1,4 @@
+-// Optional Gen 2 source/sink application. Each direction advances only on its
++// Dual-rate source/sink application. Each direction advances only on its
+ // own handshake. No host OUT traffic is required to keep EP1 IN supplied.
+ `timescale 1ns/1ps
+ `default_nettype none
+@@ -23,12 +23,13 @@
+     endfunction
+     logic [31:0] generated_q, consumed_q;
+     logic bad_q;
+-    assign in_valid = configured && gen2_active && !rst;
++    assign in_valid = configured && !rst;
+     assign in_data = pattern(generated_q);
+     assign in_last = &generated_q[6:0];
+     assign in_keep = 8'hff;
+-    assign out_ready = configured && gen2_active && !rst;
+-    assign status = {generated_q, consumed_q, 30'd0, bad_q, gen2_active, 32'h31444e55};
++    assign out_ready = configured && !rst;
++    // Flag 2 distinguishes an enabled Gen1 stream from the old gated image.
++    assign status = {generated_q, consumed_q, 29'd0, !gen2_active, bad_q, gen2_active, 32'h31444e55};
+     always_ff @(posedge clk) begin
+         if (rst) begin
+             generated_q <= 0;
+--- a/rtl/phy/xc7k/usb_10g_device_xc7k.sv
++++ b/rtl/phy/xc7k/usb_10g_device_xc7k.sv
+@@ -31,7 +31,7 @@
+     parameter bit          RX_POLARITY_INVERT  = 1'b0,
+     parameter bit          USE_FABRIC_REFCLK   = 1'b0,
+     parameter bit          USE_NORTH_REFCLK    = 1'b1,
+-    parameter logic [71:0] RXCDR_CFG_GEN1      = 72'h0380008BFF40100008,
++    parameter logic [71:0] RXCDR_CFG_GEN1      = 72'h0388008BFF40200008,
+     parameter logic [71:0] RXCDR_CFG_GEN2      = 72'h0380008BFF10200010,
+     parameter bit          ENABLE_DFE_GEN2     = 1'b1,
+     parameter bit          WIDE_BULK           = 1'b1,
+--- a/scripts/host_winusb_stream.py
++++ b/scripts/host_winusb_stream.py
+@@ -1,5 +1,5 @@
+ #!/usr/bin/env python3
+-"""Verified one-way Gen 2 WinUSB benchmark for the independent source/sink image."""
++"""Verified one-way Gen 1 WinUSB benchmark for the dual-rate source/sink image."""
+ import argparse
+ import ctypes as c
+ from ctypes import wintypes as wt
+@@ -38,8 +38,8 @@
+     magic, flags, consumed, generated = struct.unpack('<IIII', data)
+     if got.value != 16 or magic != 0x31444e55:
+         raise RuntimeError('Not the independent source/sink firmware (wrong status length or magic)')
+-    if not flags & 1:
+-        raise RuntimeError('Gen 2 is not active')
++    if flags & 1 or not flags & 4:
++        raise RuntimeError('Gen 1 stream is not active or old FPGA image is loaded')
+     if flags & 2:
+         raise RuntimeError(f'FPGA OUT data error (sticky), consumed={consumed}; reset before retry')
+     return consumed, generated
+@@ -118,7 +118,7 @@
+     index = None if reading else consumed
+     if not reading and consumed % BEATS:
+         raise RuntimeError(f'OUT stream not MiB-aligned: {consumed}')
+-    print(f'Gen 2 source/sink: OUT consumed={consumed}, IN generated={generated} beats')
++    print(f'Gen 1 source/sink: OUT consumed={consumed}, IN generated={generated} beats')
+     pipe = usb.EP_IN if reading else usb.EP_OUT
+     dev.set_policy(pipe, usb.POLICY_PIPE_TRANSFER_TIMEOUT, TIMEOUT_MS, wt.ULONG)
+     if reading:
+@@ -152,7 +152,7 @@
+     parser.add_argument('--queue', type=int, default=8, help='outstanding 1 MiB transfers')
+     parser.add_argument('--mib', type=int, default=512, help='MiB per round')
+     parser.add_argument('--rounds', type=int, default=1)
+-    parser.add_argument('--target', type=float, default=800, help='minimum decimal MB/s in every round')
++    parser.add_argument('--target', type=float, default=300, help='minimum decimal MB/s in every round')
+     args = parser.parse_args(argv)
+     if min(args.queue, args.mib, args.rounds) < 1 or not math.isfinite(args.target) or args.target <= 0:
+         parser.error('queue, mib, rounds and target must be positive and finite')

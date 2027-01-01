@@ -1,0 +1,4 @@
+Gen 1 init done in 189 cycles, CDR=0388008bff40200008
+Gen 2 switch done in 112 cycles, CDR=0b80008bff10400010
+Gen 1 fallback done in 112 cycles, CDR=0388008bff40200008
+GTX10G_INIT PASS

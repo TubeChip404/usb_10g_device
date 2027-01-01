@@ -1,0 +1,9 @@
+
+
+Status       : Error
+InstanceId   : USB\VID_0000&PID_0001\<hub>&6
+FriendlyName : 未知 USB 设备(端口重置失败)
+
+
+
+

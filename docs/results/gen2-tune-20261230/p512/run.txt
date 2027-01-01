@@ -1,0 +1,58 @@
+2026-12-30T19:38:22.549+08:00 Device/hub arrival (134431042783818141, 134428934707501904) continue-in31 False
+2026-12-30T19:38:22.550+08:00 USB\ROOT_HUB30\<hub> port 6 flags 0xf Gen 2
+2026-12-30T19:38:22.552+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 0 0 0 2 0 0 0 0
+2026-12-30T19:38:22.552+08:00 ACKs oldest first 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+2026-12-30T19:38:22.553+08:00 BEGIN part-01 verified GiB 0 expected {'IN': 0, 'OUT': 0}
+2026-12-30T19:38:22.575+08:00 USB\ROOT_HUB30\<hub> port 6 flags 0xf Gen 2
+2026-12-30T19:38:22.576+08:00 Starting beat indices {'IN': 0, 'OUT': 0}
+2026-12-30T19:38:22.576+08:00 1TiB 1 IN 8192 MiB q 8
+2026-12-30T19:38:32.237+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 3189 0 0 59 801 2 0 0
+2026-12-30T19:38:32.238+08:00 ACKs oldest first 4262e4ba 4252e89b 40426c7c 4031f05d 4021743e 4010f81f 40007c3f 4010fc00
+2026-12-30T19:38:32.238+08:00 VERIFIED IN 889.209 MB/s 0 1073743872
+2026-12-30T19:38:32.238+08:00 1TiB 2 OUT 8192 MiB q 8
+2026-12-30T19:38:42.457+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 3189 0 0 111 1250 4 0 0
+2026-12-30T19:38:42.457+08:00 ACKs oldest first 4262e4ba 4252e89b 40426c7c 4031f05d 4021743e 4010f81f 40007c3f 4010fc00
+2026-12-30T19:38:42.458+08:00 VERIFIED OUT 840.775 MB/s 1073741824 1073743872
+2026-12-30T19:38:42.458+08:00 1TiB 3 IN 8192 MiB q 8
+2026-12-30T19:38:52.119+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 6081 0 0 182 2046 4 0 0
+2026-12-30T19:38:52.119+08:00 ACKs oldest first 4010e41a 400068da 4261e8bb 42526c9c 4042707d 4031f45e 4021783f 4010fc00
+2026-12-30T19:38:52.119+08:00 VERIFIED IN 889.253 MB/s 1073741824 2147485696
+2026-12-30T19:38:52.119+08:00 1TiB 4 OUT 8192 MiB q 8
+2026-12-30T19:39:02.345+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 6081 0 0 227 2471 6 0 0
+2026-12-30T19:39:02.345+08:00 ACKs oldest first 4010e41a 400068da 4261e8bb 42526c9c 4042707d 4031f45e 4021783f 4010fc00
+2026-12-30T19:39:02.345+08:00 VERIFIED OUT 840.292 MB/s 2147483648 2147485696
+2026-12-30T19:39:02.345+08:00 1TiB 5 IN 8192 MiB q 8
+2026-12-30T19:39:12.006+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 8985 0 0 316 3242 6 0 0
+2026-12-30T19:39:12.007+08:00 ACKs oldest first 4262e4ba 4252e89b 40426c7c 4031f05d 4021743e 4010f81f 40007c3f 4010fc00
+2026-12-30T19:39:12.007+08:00 VERIFIED IN 889.288 MB/s 2147483648 3221227520
+2026-12-30T19:39:12.007+08:00 1TiB 6 OUT 8192 MiB q 8
+2026-12-30T19:39:22.228+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 8985 0 0 385 3687 8 0 0
+2026-12-30T19:39:22.228+08:00 ACKs oldest first 4262e4ba 4252e89b 40426c7c 4031f05d 4021743e 4010f81f 40007c3f 4010fc00
+2026-12-30T19:39:22.229+08:00 VERIFIED OUT 840.616 MB/s 3221225472 3221227520
+2026-12-30T19:39:22.229+08:00 1TiB 7 IN 8192 MiB q 8
+2026-12-30T19:39:31.891+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 12523 0 0 442 4469 8 0 0
+2026-12-30T19:39:31.891+08:00 ACKs oldest first 400064f9 4271e4da 426268bb 4252ec9c 4042707d 4031f45e 4021783f 4010fc00
+2026-12-30T19:39:31.891+08:00 VERIFIED IN 889.296 MB/s 3221225472 2048
+2026-12-30T19:39:31.891+08:00 1TiB 8 OUT 8192 MiB q 8
+2026-12-30T19:39:42.094+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 12523 0 0 503 4942 11 0 0
+2026-12-30T19:39:42.094+08:00 ACKs oldest first 400064f9 4271e4da 426268bb 4252ec9c 4042707d 4031f45e 4021783f 4010fc00
+2026-12-30T19:39:42.094+08:00 VERIFIED OUT 842.197 MB/s 0 2048
+2026-12-30T19:39:42.095+08:00 1TiB 9 IN 8192 MiB q 8
+2026-12-30T19:39:51.757+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 15610 0 0 570 5730 11 0 0
+2026-12-30T19:39:51.757+08:00 ACKs oldest first 4042647a 4031e85b 40216c3c 4010f01d 4000747d 4231f45e 4021783f 4010fc00
+2026-12-30T19:39:51.758+08:00 VERIFIED IN 889.201 MB/s 0 1073743872
+2026-12-30T19:39:51.758+08:00 1TiB 10 OUT 8192 MiB q 8
+2026-12-30T19:39:55.853+08:00 FAILED OSError(31, 'completion failed at MiB 3264')
+2026-12-30T19:39:55.859+08:00 STOP segment part-01 total verified GiB 72 failures 1
+Traceback (most recent call last):
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 147, in main
+    failures = run(monitor, args.output, args.continue_in31)
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 124, in run
+    raise failure
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 99, in run
+    bench.exercise(monitor, data)
+  File "<project>\scripts\host_winusb_stability.py", line 132, in exercise
+    expected[side], seconds = stream.transfer(dev, side == 'IN', mib, queue, expected[side], body)
+  File "<project>\scripts\host_winusb_stream.py", line 92, in transfer
+    raise OSError(c.get_last_error(), f'completion failed at MiB {n}')
+OSError: [Errno 31] completion failed at MiB 3264

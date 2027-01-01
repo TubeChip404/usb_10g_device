@@ -1,0 +1,42 @@
+#01 070960031bf1f6486d22dc3e872605f15920b88199eb2a069fbd070090ec51b0
+# Start of session at: Wed Dec 30 16:13:21 2026
+TARGET localhost:3121/xilinx_tcf/Digilent/<cable> DEVICE xc7k325t_0 PART xc7k325t IMAGE <project>/sim/gen2_0b/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Labtools 27-3164] End of startup status: HIGH
+PROGRAMMED <project>/sim/gen2_0b/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 30 16:13:38 2026...
+
+#02 070960031bf1f6486d22dc3e872605f15920b88199eb2a069fbd070090ec51b0
+# Start of session at: Wed Dec 30 16:15:01 2026
+TARGET localhost:3121/xilinx_tcf/Digilent/<cable> DEVICE xc7k325t_0 PART xc7k325t IMAGE <project>/sim/gen2_0b/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Labtools 27-3164] End of startup status: HIGH
+PROGRAMMED <project>/sim/gen2_0b/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 30 16:15:18 2026...
+
+#03 711e1b33e44b066352a84de14ea92d36bc2c580314d0fc62f14a00c22c755e87
+# Start of session at: Wed Dec 30 16:15:50 2026
+TARGET localhost:3121/xilinx_tcf/Digilent/<cable> DEVICE xc7k325t_0 PART xc7k325t IMAGE <project>/sim/dual_rate_20261230/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Labtools 27-3164] End of startup status: HIGH
+PROGRAMMED <project>/sim/dual_rate_20261230/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 30 16:16:07 2026...
+
+#04 070960031bf1f6486d22dc3e872605f15920b88199eb2a069fbd070090ec51b0
+# Start of session at: Wed Dec 30 16:16:39 2026
+TARGET localhost:3121/xilinx_tcf/Digilent/<cable> DEVICE xc7k325t_0 PART xc7k325t IMAGE <project>/sim/gen2_0b/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Labtools 27-3164] End of startup status: HIGH
+PROGRAMMED <project>/sim/gen2_0b/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 30 16:16:55 2026...
+
+#05 711e1b33e44b066352a84de14ea92d36bc2c580314d0fc62f14a00c22c755e87
+# Start of session at: Wed Dec 30 16:17:49 2026
+TARGET localhost:3121/xilinx_tcf/Digilent/<cable> DEVICE xc7k325t_0 PART xc7k325t IMAGE <project>/sim/dual_rate_20261230/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Labtools 27-3164] End of startup status: HIGH
+PROGRAMMED <project>/sim/dual_rate_20261230/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 30 16:18:06 2026...
+
+#06 711e1b33e44b066352a84de14ea92d36bc2c580314d0fc62f14a00c22c755e87
+# Start of session at: Wed Dec 30 16:20:18 2026
+TARGET localhost:3121/xilinx_tcf/Digilent/<cable> DEVICE xc7k325t_0 PART xc7k325t IMAGE <project>/sim/dual_rate_20261230/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Labtools 27-3164] End of startup status: HIGH
+PROGRAMMED <project>/sim/dual_rate_20261230/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 30 16:20:35 2026...
+

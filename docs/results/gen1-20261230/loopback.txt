@@ -1,0 +1,79 @@
+--- loop_rate.txt ---
+2026-12-30T13:36:47.992 VID:PID=1D50:605A port 2 protocols 0x4 flags 0xb SuperSpeed+ False SuperSpeed_or_higher True device_arrival 2026-12-30T13:36:47.442 hub_arrival 2026-12-28T17:02:52.703
+
+--- loop_bench.txt ---
+2026-12-30T13:36:58.7951287+08:00
+Opened WinUSB: (speed=WinUSB code=3; check hub or LTSSM for negotiated rate)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS]   64 KB q= 8:  15.99 MB/dir in 0.047 s -> 337.07 MB/s per dir (674.15 MB/s bidir) (verified)
+exit=0
+2026-12-30T13:36:58.9242451+08:00
+Opened WinUSB: (speed=WinUSB code=3; check hub or LTSSM for negotiated rate)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 1024 KB q= 4: 268.44 MB/dir in 0.736 s -> 364.69 MB/s per dir (729.38 MB/s bidir) (verified)
+exit=0
+2026-12-30T13:36:59.7519574+08:00
+Opened WinUSB: (speed=WinUSB code=3; check hub or LTSSM for negotiated rate)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 1024 KB q= 8: 268.44 MB/dir in 0.736 s -> 364.75 MB/s per dir (729.50 MB/s bidir) (verified)
+exit=0
+2026-12-30T13:37:00.5831325+08:00
+Opened WinUSB: (speed=WinUSB code=3; check hub or LTSSM for negotiated rate)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 1024 KB q=16: 268.44 MB/dir in 0.736 s -> 364.87 MB/s per dir (729.74 MB/s bidir) (verified)
+exit=0
+2026-12-30T13:37:01.4353613+08:00
+Opened WinUSB: (speed=WinUSB code=3; check hub or LTSSM for negotiated rate)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 1024 KB q= 8: 1073.74 MB/dir in 2.941 s -> 365.04 MB/s per dir (730.09 MB/s bidir) (verified)
+exit=0
+
+--- loop_stress.txt ---
+2026-12-30T13:37:17.512 VID:PID=1D50:605A port 2 protocols 0x4 flags 0xb SuperSpeed+ False SuperSpeed_or_higher True device_arrival 2026-12-30T13:37:08.641 hub_arrival 2026-12-28T17:02:52.703
+2026-12-30T13:37:17.514 BEGIN 1 of 20 arrival 2026-12-30T13:37:08.641
+[PASS] 1024 KB q= 8: 1073.74 MB/dir in 2.941 s -> 365.08 MB/s per dir (730.17 MB/s bidir) (verified)
+2026-12-30T13:37:20.486 BEGIN 2 of 20 arrival 2026-12-30T13:37:08.641
+2026-12-30T13:37:23.015 device 2026-12-30T13:37:08.641 hub 2026-12-28T17:02:52.703
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+  File "host_winusb_bench.py", line 463, in bench_async
+    raise RuntimeError(f"bench {chunk_size}B q={queue_depth}: tx={tx_err[0]} rx={rx_err[0]}")
+RuntimeError: bench 1048576B q=8: tx=TX result err=31 at chunk 866 rx=RX result err=31 at chunk 866
+
+--- loop_pnp.log ---
+2026-12-30T13:35:39.6376600+08:00 START 1D50:605A duration=180
+2026-12-30T13:35:41.0323071+08:00 present=True arrival=12/30/2026 13:35:31 removal= problem=0
+2026-12-30T13:35:49.0548271+08:00 present=True arrival=12/30/2026 13:35:47 removal= problem=0
+2026-12-30T13:36:15.2834587+08:00 present=False arrival=12/30/2026 13:35:47 removal=12/30/2026 13:36:15 problem=
+2026-12-30T13:36:17.5681275+08:00 present=True arrival=12/30/2026 13:36:15 removal= problem=0
+2026-12-30T13:36:21.8996728+08:00 present=True arrival=12/30/2026 13:36:21 removal= problem=0
+2026-12-30T13:36:41.5832093+08:00 present=True arrival=12/30/2026 13:36:39 removal= problem=0
+2026-12-30T13:36:48.4153766+08:00 present=True arrival=12/30/2026 13:36:47 removal= problem=0
+2026-12-30T13:36:54.5671263+08:00 present=True arrival=12/30/2026 13:36:52 removal= problem=0
+2026-12-30T13:36:58.6943071+08:00 present=True arrival=12/30/2026 13:36:58 removal= problem=0
+2026-12-30T13:37:09.1191010+08:00 present=True arrival=12/30/2026 13:37:08 removal= problem=0
+2026-12-30T13:37:23.7693119+08:00 present=True arrival=12/30/2026 13:37:23 removal= problem=0
+2026-12-30T13:37:29.9993944+08:00 present=True arrival=12/30/2026 13:37:29 removal= problem=0
+2026-12-30T13:38:11.4421338+08:00 present=True arrival=12/30/2026 13:38:10 removal= problem=0
+2026-12-30T13:38:39.0139495+08:00 present=True arrival=12/30/2026 13:38:38 removal= problem=0
+2026-12-30T13:38:40.9205218+08:00 END samples=88 new_arrivals=12 absent_samples=1 unknown_samples=0
+
+--- loop_events.txt ---
+2026-12-30T13:36:48.617 device 2026-12-30T13:36:47.442 hub 2026-12-28T17:02:52.703
+2026-12-30T13:36:52.621 device absent:13 hub 2026-12-28T17:02:52.703
+2026-12-30T13:36:53.055 device 2026-12-30T13:36:52.990 hub 2026-12-28T17:02:52.703
+2026-12-30T13:36:58.280 device absent:13 hub 2026-12-28T17:02:52.703
+2026-12-30T13:36:58.497 device 2026-12-30T13:36:58.434 hub 2026-12-28T17:02:52.703
+2026-12-30T13:37:08.497 device absent:13 hub 2026-12-28T17:02:52.703
+2026-12-30T13:37:08.716 device 2026-12-30T13:37:08.641 hub 2026-12-28T17:02:52.703
+2026-12-30T13:37:23.082 device absent:13 hub 2026-12-28T17:02:52.703
+2026-12-30T13:37:23.517 device 2026-12-30T13:37:23.439 hub 2026-12-28T17:02:52.703
+2026-12-30T13:37:28.294 device absent:13 hub 2026-12-28T17:02:52.703
+2026-12-30T13:37:28.623 device 2026-12-30T13:37:28.530 hub 2026-12-28T17:02:52.703
+2026-12-30T13:37:28.947 device absent:13 hub 2026-12-28T17:02:52.703
+2026-12-30T13:37:29.168 device 2026-12-30T13:37:29.163 hub 2026-12-28T17:02:52.703
+2026-12-30T13:38:10.329 device absent:13 hub 2026-12-28T17:02:52.703
+2026-12-30T13:38:10.547 device 2026-12-30T13:38:10.458 hub 2026-12-28T17:02:52.703
+2026-12-30T13:38:38.578 device absent:13 hub 2026-12-28T17:02:52.703
+2026-12-30T13:38:38.795 device 2026-12-30T13:38:38.742 hub 2026-12-28T17:02:52.703
+2026-12-30T13:38:55.545 END samples 1141 arrival_changes 8 absent_or_unknown 21 last 2026-12-30T13:38:38.742

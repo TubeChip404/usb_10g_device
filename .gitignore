@@ -1,0 +1,41 @@
+# Vivado & XSim
+sim/
+*.jou
+*.log
+*.pb
+*.wdb
+*.vcd
+*.str
+xsim.dir/
+.Xil/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+vivado*.zip
+*.bit
+*.ltx
+*.dcp
+*.xpr
+*.gen/
+*.sim/
+*.srcs/
+/dist/
+*.pyc
+
+# Local reference copy and exploratory sweeps tied to the lab setup
+/usb3_pipe_manual.html
+/scripts/scan_cdr_grid.tcl
+/scripts/scan_cdr_fine.tcl
+
+# Yosys / Formal
+*.cnf
+*.aig
+*.il
+formal_out/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/

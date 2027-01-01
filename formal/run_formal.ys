@@ -1,0 +1,24 @@
+# Yosys 0.71 formal flow for usb3_bulk_loopback.
+# Run from the project root: yosys -s formal/run_formal.ys
+read_verilog -formal rtl/common/usb3_bulk_loopback.v
+read_verilog -formal formal/usb3_bulk_loopback_formal.v
+prep -top usb3_bulk_loopback_formal
+flatten
+memory_map
+clk2fflogic
+chformal -lower
+# Yosys' sat command has no $cover cell model. The proof removes the cover
+# cells and checks the same predicates explicitly below by forcing each one at
+# step 20 and requiring a satisfying model.
+chformal -remove -cover
+
+# Bounded model check with Yosys' built-in SAT solver.
+sat -verify -prove-asserts -seq 20 -set-init-zero -show-all
+
+# Vacuity checks. Each command must find a model (the run script checks for four
+# "SAT solving finished - model found" markers). If a predicate were
+# unreachable, the corresponding check would report UNSAT and fail validation.
+sat -seq 20 -set-init-zero -set-at 20 f_cover_handshake_w 1 -show f_cover_handshake_w
+sat -seq 20 -set-init-zero -set-at 20 f_cover_full_w 1 -show f_cover_full_w
+sat -seq 20 -set-init-zero -set-at 20 f_cover_full_count_w 1 -show f_cover_full_count_w
+sat -seq 20 -set-init-zero -set-at 20 f_cover_stall_w 1 -show f_cover_stall_w

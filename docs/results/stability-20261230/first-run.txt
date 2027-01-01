@@ -1,0 +1,171 @@
+Stream128 / AX7325 / 2026-12-30 UTC+08:00
+Original business test stopped at first failed I/O. No FPGA reload. Host paths removed.
+--- initial.txt ---
+2026-12-30T13:15:28.367874+08:00
+image SHA256 cbc6dace8ab598784e953da22f62f78df053f3f1caaef7785ce25493cbfce07b
+Gen2 active; sticky=0; consumed,generated= (201326592, 201328640)
+
+--- soak.txt ---
+2026-12-30T13:16:40.671+08:00 B0 START, Gen2=1 sticky=0 (201326592, 201328640)
+2026-12-30T13:16:40.671+08:00 BEGIN 1 resume IN 128 MiB q= 8 first beat= 201326592
+2026-12-30T13:16:40.825+08:00 VERIFIED 1 resume IN 885.200 MB/s PASS
+2026-12-30T13:16:40.825+08:00 BEGIN 2 resume OUT 128 MiB q= 8 first beat= 201326592
+2026-12-30T13:16:40.987+08:00 VERIFIED 2 resume OUT 840.833 MB/s PASS
+2026-12-30T13:16:40.987+08:00 BEGIN 3 sustained IN 8192 MiB q= 8 first beat= 218103808
+2026-12-30T13:16:50.665+08:00 VERIFIED 3 sustained IN 887.741 MB/s PASS
+2026-12-30T13:16:50.666+08:00 BEGIN 4 sustained IN 8192 MiB q= 8 first beat= 1291845632
+2026-12-30T13:17:00.345+08:00 VERIFIED 4 sustained IN 887.552 MB/s PASS
+2026-12-30T13:17:00.345+08:00 BEGIN 5 sustained IN 8192 MiB q= 8 first beat= 2365587456
+2026-12-30T13:17:10.027+08:00 VERIFIED 5 sustained IN 887.459 MB/s PASS
+2026-12-30T13:17:10.027+08:00 BEGIN 6 sustained IN 8192 MiB q= 8 first beat= 3439329280
+2026-12-30T13:17:19.707+08:00 VERIFIED 6 sustained IN 887.652 MB/s PASS
+2026-12-30T13:17:19.707+08:00 BEGIN 7 sustained IN 8192 MiB q= 8 first beat= 218103808
+2026-12-30T13:17:29.390+08:00 VERIFIED 7 sustained IN 887.207 MB/s PASS
+2026-12-30T13:17:29.390+08:00 BEGIN 8 sustained IN 8192 MiB q= 8 first beat= 1291845632
+2026-12-30T13:17:39.065+08:00 VERIFIED 8 sustained IN 888.069 MB/s PASS
+2026-12-30T13:17:39.065+08:00 BEGIN 9 sustained IN 8192 MiB q= 8 first beat= 2365587456
+2026-12-30T13:17:48.746+08:00 VERIFIED 9 sustained IN 887.562 MB/s PASS
+2026-12-30T13:17:48.746+08:00 BEGIN 10 sustained IN 8192 MiB q= 8 first beat= 3439329280
+2026-12-30T13:17:58.424+08:00 VERIFIED 10 sustained IN 887.749 MB/s PASS
+2026-12-30T13:17:58.424+08:00 BEGIN 11 sustained OUT 8192 MiB q= 8 first beat= 218103808
+2026-12-30T13:18:08.674+08:00 VERIFIED 11 sustained OUT 838.293 MB/s PASS
+2026-12-30T13:18:08.674+08:00 BEGIN 12 sustained OUT 8192 MiB q= 8 first beat= 1291845632
+2026-12-30T13:18:18.913+08:00 VERIFIED 12 sustained OUT 839.267 MB/s PASS
+2026-12-30T13:18:18.913+08:00 BEGIN 13 sustained OUT 8192 MiB q= 8 first beat= 2365587456
+2026-12-30T13:18:29.153+08:00 VERIFIED 13 sustained OUT 839.225 MB/s PASS
+2026-12-30T13:18:29.153+08:00 BEGIN 14 sustained OUT 8192 MiB q= 8 first beat= 3439329280
+2026-12-30T13:18:39.386+08:00 VERIFIED 14 sustained OUT 839.663 MB/s PASS
+2026-12-30T13:18:39.386+08:00 BEGIN 15 sustained OUT 8192 MiB q= 8 first beat= 218103808
+2026-12-30T13:18:49.586+08:00 VERIFIED 15 sustained OUT 842.495 MB/s PASS
+2026-12-30T13:18:49.586+08:00 BEGIN 16 sustained OUT 8192 MiB q= 8 first beat= 1291845632
+2026-12-30T13:18:59.812+08:00 VERIFIED 16 sustained OUT 840.206 MB/s PASS
+2026-12-30T13:18:59.812+08:00 BEGIN 17 sustained OUT 8192 MiB q= 8 first beat= 2365587456
+2026-12-30T13:19:10.025+08:00 VERIFIED 17 sustained OUT 841.502 MB/s PASS
+2026-12-30T13:19:10.025+08:00 BEGIN 18 sustained OUT 8192 MiB q= 8 first beat= 3439329280
+2026-12-30T13:19:20.211+08:00 VERIFIED 18 sustained OUT 843.514 MB/s PASS
+2026-12-30T13:19:20.211+08:00 BEGIN 19 switch IN 2048 MiB q= 4 first beat= 218103808
+2026-12-30T13:19:22.631+08:00 VERIFIED 19 switch IN 887.967 MB/s PASS
+2026-12-30T13:19:22.631+08:00 BEGIN 20 switch OUT 2048 MiB q= 4 first beat= 218103808
+2026-12-30T13:19:25.183+08:00 VERIFIED 20 switch OUT 842.158 MB/s PASS
+2026-12-30T13:19:25.183+08:00 BEGIN 21 switch IN 2048 MiB q= 8 first beat= 486539264
+2026-12-30T13:19:27.605+08:00 VERIFIED 21 switch IN 887.539 MB/s PASS
+2026-12-30T13:19:27.605+08:00 BEGIN 22 switch OUT 2048 MiB q= 8 first beat= 486539264
+2026-12-30T13:19:30.171+08:00 VERIFIED 22 switch OUT 837.809 MB/s PASS
+2026-12-30T13:19:30.171+08:00 BEGIN 23 switch IN 2048 MiB q= 16 first beat= 754974720
+2026-12-30T13:19:32.597+08:00 VERIFIED 23 switch IN 887.170 MB/s PASS
+2026-12-30T13:19:32.597+08:00 BEGIN 24 switch OUT 2048 MiB q= 16 first beat= 754974720
+2026-12-30T13:19:35.175+08:00 VERIFIED 24 switch OUT 834.695 MB/s PASS
+2026-12-30T13:19:35.175+08:00 BEGIN 25 switch IN 2048 MiB q= 4 first beat= 1023410176
+2026-12-30T13:19:37.596+08:00 VERIFIED 25 switch IN 887.547 MB/s PASS
+2026-12-30T13:19:37.596+08:00 BEGIN 26 switch OUT 2048 MiB q= 4 first beat= 1023410176
+2026-12-30T13:19:40.147+08:00 VERIFIED 26 switch OUT 842.557 MB/s PASS
+2026-12-30T13:19:40.147+08:00 BEGIN 27 switch IN 2048 MiB q= 8 first beat= 1291845632
+2026-12-30T13:19:42.567+08:00 VERIFIED 27 switch IN 888.210 MB/s PASS
+2026-12-30T13:19:42.567+08:00 BEGIN 28 switch OUT 2048 MiB q= 8 first beat= 1291845632
+2026-12-30T13:19:45.124+08:00 VERIFIED 28 switch OUT 841.062 MB/s PASS
+2026-12-30T13:19:45.124+08:00 BEGIN 29 switch IN 2048 MiB q= 16 first beat= 1560281088
+2026-12-30T13:19:47.547+08:00 VERIFIED 29 switch IN 887.613 MB/s PASS
+2026-12-30T13:19:47.547+08:00 BEGIN 30 switch OUT 2048 MiB q= 16 first beat= 1560281088
+2026-12-30T13:19:50.122+08:00 VERIFIED 30 switch OUT 835.638 MB/s PASS
+2026-12-30T13:19:50.122+08:00 BEGIN 31 switch IN 2048 MiB q= 4 first beat= 1828716544
+2026-12-30T13:19:52.544+08:00 VERIFIED 31 switch IN 887.315 MB/s PASS
+2026-12-30T13:19:52.544+08:00 BEGIN 32 switch OUT 2048 MiB q= 4 first beat= 1828716544
+2026-12-30T13:19:55.091+08:00 VERIFIED 32 switch OUT 843.232 MB/s PASS
+2026-12-30T13:19:55.091+08:00 BEGIN 33 switch IN 2048 MiB q= 8 first beat= 2097152000
+2026-12-30T13:19:57.514+08:00 VERIFIED 33 switch IN 887.496 MB/s PASS
+2026-12-30T13:19:57.514+08:00 BEGIN 34 switch OUT 2048 MiB q= 8 first beat= 2097152000
+2026-12-30T13:20:00.072+08:00 VERIFIED 34 switch OUT 840.466 MB/s PASS
+2026-12-30T13:20:00.072+08:00 BEGIN 35 switch IN 2048 MiB q= 16 first beat= 2365587456
+2026-12-30T13:20:02.499+08:00 VERIFIED 35 switch IN 886.297 MB/s PASS
+2026-12-30T13:20:02.499+08:00 BEGIN 36 switch OUT 2048 MiB q= 16 first beat= 2365587456
+2026-12-30T13:20:05.070+08:00 VERIFIED 36 switch OUT 837.283 MB/s PASS
+2026-12-30T13:20:05.070+08:00 BEGIN 37 switch IN 2048 MiB q= 4 first beat= 2634022912
+2026-12-30T13:20:07.488+08:00 VERIFIED 37 switch IN 888.458 MB/s PASS
+2026-12-30T13:20:07.488+08:00 BEGIN 38 switch OUT 2048 MiB q= 4 first beat= 2634022912
+2026-12-30T13:20:10.032+08:00 VERIFIED 38 switch OUT 844.733 MB/s PASS
+2026-12-30T13:20:10.032+08:00 BEGIN 39 switch IN 2048 MiB q= 8 first beat= 2902458368
+2026-12-30T13:20:11.092+08:00 STOPPED switch IN verified rounds 38 reason OSError(31, 'completion failed at MiB 894')
+Traceback (most recent call last):
+  File "soak.py", line 83, in <module>
+    try:run()
+  File "soak.py", line 65, in run
+    for direction in ('IN','OUT'):test(d,'switch',direction,2048,(4,8,16)[i%3])
+  File "soak.py", line 45, in test
+    nxt,dt=s.transfer(dev,side=='IN',mib,q,prev,body)
+  File "host_winusb_stream.py", line 90, in transfer
+    raise OSError(c.get_last_error(), f'completion failed at MiB {n}')
+OSError: [Errno 31] completion failed at MiB 894
+
+--- pnp.txt ---
+2026-12-30T13:16:40.7247492+08:00 START passive PnP monitor (no WinUSB traffic)
+2026-12-30T13:16:42.1807227+08:00 present=True arrival=12/30/2026 12:55:10 removal= problem=0
+2026-12-30T13:17:39.9619109+08:00 present=True arrival=12/30/2026 12:55:10 removal= problem=0
+2026-12-30T13:18:39.5599102+08:00 present=True arrival=12/30/2026 12:55:10 removal= problem=0
+2026-12-30T13:19:38.8248810+08:00 present=True arrival=12/30/2026 12:55:10 removal= problem=0
+2026-12-30T13:20:12.4037841+08:00 END samples=107 new_arrivals=0 absent=0 unknown=0 problem_samples=0 elapsed_s=211.7070777
+
+--- failure_state.txt ---
+2026-12-30T13:20:26.4579311+08:00
+
+KeyName                        Data               
+-------                        ----               
+DEVPKEY_Device_LastArrivalDate 2026/12/30 12:55:10
+DEVPKEY_Device_LastRemovalDate                    
+DEVPKEY_Device_IsPresent       True               
+DEVPKEY_Device_ProblemCode     0                  
+
+
+Gen 2 active, sticky=0, B0 OUT/IN: (2902458368, 3019752832)
+
+--- after_failure.txt ---
+2026-12-30T13:20:44.518831+08:00
+after failure: OUT/IN 2902458368 3019752832 increment versus last accepted round: 117292416 beats; (894, 114048) whole MiB + remaining beats; generated extra bytes vs 894 MiB: 912384
+
+KeyName                        Data               
+-------                        ----               
+DEVPKEY_Device_LastArrivalDate 2026/12/30 12:55:10
+DEVPKEY_Device_LastRemovalDate                    
+DEVPKEY_Device_IsPresent       True               
+DEVPKEY_Device_ProblemCode     0
+
+--- probe.txt ---
+2026-12-30T13:21:11.783047+08:00
+Before probe 2902458368 3019752832
+Probe next bytes 136192 expected first pair 80bd01007f42feff
+Traceback (most recent call last):
+  File "<stdin>", line 9, in <module>
+  File "host_winusb_bench.py", line 292, in sync_xfer
+    raise TimeoutError(f"Pipe 0x{pipe:02x} wait={w}")
+TimeoutError: Pipe 0x81 wait=258
+
+--- outprobe.txt ---
+2026-12-30T13:21:29.967205+08:00
+B0: OUT/IN 2902458368 3019752832
+OUT 1MiB completion time 0.0013728000049013644 status after OUT: (2902589440, 3019752832) expected consumed 2902589440
+
+KeyName                        Data               
+-------                        ----               
+DEVPKEY_Device_LastArrivalDate 2026/12/30 12:55:10
+DEVPKEY_Device_LastRemovalDate                    
+DEVPKEY_Device_IsPresent       True               
+DEVPKEY_Device_ProblemCode     0
+
+--- pipe_reset.txt ---
+2026-12-30T13:21:47.099094+08:00
+Before ResetPipe 2902589440 3019752832
+WinUsb_ResetPipe(0x81) returned success
+After ResetPipe 2902589440 3019752832
+Received 136192 first pair 80bd01007f42feff expected 80bd01007f42feff matches remaining segment True
+Final B0: (2902589440, 3019769856)
+
+--- supplementary harness start (no Bulk I/O) ---
+2026-12-30T13:22:20.254+08:00 B0 START, Gen2=1 sticky=0 (2902589440, 3019769856)
+2026-12-30T13:22:20.254+08:00 STOPPED init - verified rounds 0 reason TypeError("test() missing 1 required positional argument: 'q'")
+Traceback (most recent call last):
+  File "soak.py", line 80, in <module>
+    try:run()
+  File "soak.py", line 60, in run
+    for direction in ('IN','OUT'):test(d,'after_reset',128,8)
+TypeError: test() missing 1 required positional argument: 'q'
+
+Missing argument corrected before the follow-up run.

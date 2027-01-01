@@ -1,0 +1,33 @@
+[production-32 / release80_180256.txt]
+2026-12-29T18:02:59.7821491+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 18:02:56 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 5.873 s -> 365.68 MB/s per dir (731.36 MB/s bidir) (verified)
+2026-12-29T18:03:07.1501380+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 18:02:56 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+
+[production-64 / wide64_183500.txt]
+2026-12-29T18:35:03.5540739+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 18:35:00 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS]   64 KB q= 8:  15.99 MB/dir in 0.029 s -> 559.91 MB/s per dir (1119.82 MB/s bidir) (verified)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS]  256 KB q= 8:  63.96 MB/dir in 0.106 s -> 603.39 MB/s per dir (1206.78 MB/s bidir) (verified)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 1024 KB q= 8: 127.93 MB/dir in 0.204 s -> 627.73 MB/s per dir (1255.46 MB/s bidir) (verified)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.848 s -> 633.22 MB/s per dir (1266.45 MB/s bidir) (verified)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.385 s -> 634.39 MB/s per dir (1268.78 MB/s bidir) (verified)
+2026-12-29T18:35:09.9544995+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 18:35:00 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+
+[production-64 / wide64_queue_183531.txt]
+2026-12-29T18:35:32.9135983+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 18:35:00 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 1024 KB q=16: 536.87 MB/dir in 0.851 s -> 631.21 MB/s per dir (1262.42 MB/s bidir) (verified)
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 2048 KB q= 8: 536.87 MB/dir in 0.850 s -> 631.60 MB/s per dir (1263.21 MB/s bidir) (verified)
+2026-12-29T18:35:36.2339788+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 18:35:00 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+
+[ila-64 / wide64_bulk.log]
+WATCH 18:29:27 live=e6000000 cfg/u3/reset/rec=01000001 local/ts1/other/loss=00010001 flags=00038139 frozen=0,0,0,0,0,0,0,0,0,0,0,0 latest=1,0,1,2,3,4,5,6,7,8,9,6 phy=52000e0f
+[PASS] Smoke test (4B..16KB) verified 0 errors!
+[PASS] 1024 KB q= 8: 535.82 MB/dir in 0.850 s -> 630.60 MB/s per dir (1261.20 MB/s bidir) (verified)
+WATCH 18:29:28 live=e6000000 cfg/u3/reset/rec=00000002 local/ts1/other/loss=01010001 flags=00078139 frozen=0,0,0,0,0,0,0,0,0,0,0,0 latest=0,0,0,6,7,8,9,6,7,8,9,6 phy=d2000e0f

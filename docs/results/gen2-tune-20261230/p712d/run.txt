@@ -1,0 +1,50 @@
+2026-12-30T19:19:30.814+08:00 Device/hub arrival (134431031527573892, 134428934707501904) continue-in31 False
+2026-12-30T19:19:30.814+08:00 USB\ROOT_HUB30\<hub> port 6 flags 0xf Gen 2
+2026-12-30T19:19:30.816+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 0 0 0 0 0 0 0 0
+2026-12-30T19:19:30.816+08:00 ACKs oldest first 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+2026-12-30T19:19:30.817+08:00 BEGIN part-01 verified GiB 0 expected {'IN': 0, 'OUT': 0}
+2026-12-30T19:19:30.836+08:00 USB\ROOT_HUB30\<hub> port 6 flags 0xf Gen 2
+2026-12-30T19:19:30.836+08:00 Starting beat indices {'IN': 0, 'OUT': 0}
+2026-12-30T19:19:30.837+08:00 1TiB 1 IN 8192 MiB q 8
+2026-12-30T19:19:40.497+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 1438 0 0 42 766 0 0 0
+2026-12-30T19:19:40.497+08:00 ACKs oldest first 4010e41a 400068da 4261e8bb 42526c9c 4042707d 4031f45e 4021783f 4010fc00
+2026-12-30T19:19:40.498+08:00 VERIFIED IN 889.377 MB/s 0 1073743872
+2026-12-30T19:19:40.498+08:00 1TiB 2 OUT 8192 MiB q 8
+2026-12-30T19:19:50.673+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 1438 0 0 104 1220 1 0 0
+2026-12-30T19:19:50.673+08:00 ACKs oldest first 4010e41a 400068da 4261e8bb 42526c9c 4042707d 4031f45e 4021783f 4010fc00
+2026-12-30T19:19:50.673+08:00 VERIFIED OUT 844.496 MB/s 1073741824 1073743872
+2026-12-30T19:19:50.673+08:00 1TiB 3 IN 8192 MiB q 8
+2026-12-30T19:20:00.329+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 2726 0 3 155 1918 1 0 0
+2026-12-30T19:20:00.329+08:00 ACKs oldest first 4010e41a 400068da 4261e8bb 42526c9c 4042707d 4031f45e 4021783f 4010fc00
+2026-12-30T19:20:00.329+08:00 VERIFIED IN 889.815 MB/s 1073741824 2147485696
+2026-12-30T19:20:00.329+08:00 1TiB 4 OUT 8192 MiB q 8
+2026-12-30T19:20:10.494+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 2726 0 3 195 2349 2 0 0
+2026-12-30T19:20:10.495+08:00 ACKs oldest first 4010e41a 400068da 4261e8bb 42526c9c 4042707d 4031f45e 4021783f 4010fc00
+2026-12-30T19:20:10.495+08:00 VERIFIED OUT 845.348 MB/s 2147483648 2147485696
+2026-12-30T19:20:10.495+08:00 1TiB 5 IN 8192 MiB q 8
+2026-12-30T19:20:20.154+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 4092 0 4 252 3057 2 0 0
+2026-12-30T19:20:20.154+08:00 ACKs oldest first 4042647a 4031e85b 40216c3c 4010f01d 4000747d 4231f45e 4021783f 4010fc00
+2026-12-30T19:20:20.154+08:00 VERIFIED IN 889.515 MB/s 2147483648 3221227520
+2026-12-30T19:20:20.154+08:00 1TiB 6 OUT 8192 MiB q 8
+2026-12-30T19:20:30.337+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 4092 0 4 289 3454 4 0 0
+2026-12-30T19:20:30.337+08:00 ACKs oldest first 4042647a 4031e85b 40216c3c 4010f01d 4000747d 4231f45e 4021783f 4010fc00
+2026-12-30T19:20:30.338+08:00 VERIFIED OUT 843.872 MB/s 3221225472 3221227520
+2026-12-30T19:20:30.338+08:00 1TiB 7 IN 8192 MiB q 8
+2026-12-30T19:20:39.999+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 5348 0 7 356 4219 4 0 0
+2026-12-30T19:20:39.999+08:00 ACKs oldest first 4042647a 4031e85b 40216c3c 4010f01d 4000747d 4231f45e 4021783f 4010fc00
+2026-12-30T19:20:39.999+08:00 VERIFIED IN 889.374 MB/s 3221225472 2048
+2026-12-30T19:20:40.000+08:00 1TiB 8 OUT 8192 MiB q 8
+2026-12-30T19:20:45.193+08:00 FAILED OSError(31, 'completion failed at MiB 4159')
+2026-12-30T19:20:45.198+08:00 STOP segment part-01 total verified GiB 56 failures 1
+Traceback (most recent call last):
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 147, in main
+    failures = run(monitor, args.output, args.continue_in31)
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 124, in run
+    raise failure
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 99, in run
+    bench.exercise(monitor, data)
+  File "<project>\scripts\host_winusb_stability.py", line 132, in exercise
+    expected[side], seconds = stream.transfer(dev, side == 'IN', mib, queue, expected[side], body)
+  File "<project>\scripts\host_winusb_stream.py", line 92, in transfer
+    raise OSError(c.get_last_error(), f'completion failed at MiB {n}')
+OSError: [Errno 31] completion failed at MiB 4159

@@ -1,0 +1,117 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Wed Dec 30 14:36:11 2026
+| Host         : <host> running 64-bit major release  (build 9200)
+| Command      : report_methodology -file {<project>\docs\results\gen1-retest-20261230\stream_methodology.rpt}
+| Design       : usb_10g_device_xc7k
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: checkpoint_usb_10g_device_xc7k_postroute_physopt
+      Design limits: <entire design considered>
+             Max violations: <unlimited>
+             Violations found: 13
++-----------+------------------+------------------------------------------------------+------------+
+| Rule      | Severity         | Description                                          | Violations |
++-----------+------------------+------------------------------------------------------+------------+
+| TIMING-25 | Critical Warning | Invalid clock waveform on gigabit transceiver (GT)   | 1          |
+| LUTAR-1   | Warning          | LUT drives async reset alert                         | 4          |
+| PDRC-190  | Warning          | Suboptimally placed synchronized register chain      | 3          |
+| TIMING-9  | Warning          | Unknown CDC Logic                                    | 1          |
+| XDCC-4    | Warning          | User Clock constraint overwritten with the same name | 2          |
+| XDCC-8    | Warning          | User Clock constraint overwritten on the same source | 2          |
++-----------+------------------+------------------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-25#1 Critical Warning
+Invalid clock waveform on gigabit transceiver (GT)  
+The waveform of the user clock tx_pma defined on the transceiver output pin u_usb_10g_device/u_phy/u_gt/u_gtx/TXOUTCLK or on the net connected to that pin is not consistent with the transceiver settings. The auto-derived clock period is 4.000 and the user-defined clock period is 8.000. The expected clock waveform is computed based on the GT settings and the incoming clock to the transceiver. It is recommended to check that there are no missing clocks to the GT and that all the transceiver settings are correct
+Related violations: <none>
+
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell u_usb_10g_device/u_phy/u_gt/u_rx_clocks/mem_reg_i_3__0, with 2 or more inputs, drives asynchronous preset/clear pin(s) u_usb_10g_device/u_phy/u_g1_rx_reset/rst_meta_r_reg/PRE
+u_usb_10g_device/u_phy/u_g1_rx_reset/rst_sync_r_reg/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#2 Warning
+LUT drives async reset alert  
+LUT cell u_usb_10g_device/u_phy/u_gt/u_rx_clocks/rst_meta_r_i_1__0, with 2 or more inputs, drives asynchronous preset/clear pin(s) u_usb_10g_device/u_phy/u_rx_path_rst/rst_meta_r_reg/PRE
+u_usb_10g_device/u_phy/u_rx_path_rst/rst_sync_r_reg/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#3 Warning
+LUT drives async reset alert  
+LUT cell u_usb_10g_device/u_phy/u_gt/u_tx_init/data_q[31]_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) u_usb_10g_device/u_phy/u_g1_tx_reset/rst_meta_r_reg/PRE
+u_usb_10g_device/u_phy/u_g1_tx_reset/rst_sync_r_reg/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#4 Warning
+LUT drives async reset alert  
+LUT cell u_usb_10g_device/u_phy/u_gt/u_tx_init/rst_meta_r_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) u_usb_10g_device/u_phy/u_tx_path_rst/rst_meta_r_reg/PRE
+u_usb_10g_device/u_phy/u_tx_path_rst/rst_sync_r_reg/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+PDRC-190#1 Warning
+Suboptimally placed synchronized register chain  
+The FDPE cell u_usb_10g_device/u_phy/u_g1_rx_reset/rst_sync_r_reg in site SLICE_X116Y222 is part of a synchronized register chain that is suboptimally placed as the load FDRE cell u_usb_10g_device/u_phy/u_g1_rx_reset/g_sync_output.local_rst_reg[0] is not placed in the same (SLICE) site.
+Related violations: <none>
+
+PDRC-190#2 Warning
+Suboptimally placed synchronized register chain  
+The FDPE cell u_usb_10g_device/u_phy/u_g1_tx_reset/rst_sync_r_reg in site SLICE_X135Y217 is part of a synchronized register chain that is suboptimally placed as the load FDRE cell u_usb_10g_device/u_phy/u_g1_tx_reset/g_sync_output.local_rst_reg[0] is not placed in the same (SLICE) site.
+Related violations: <none>
+
+PDRC-190#3 Warning
+Suboptimally placed synchronized register chain  
+The FDPE cell u_usb_10g_device/u_reset_sync/rst_sync_r_reg in site SLICE_X113Y206 is part of a synchronized register chain that is suboptimally placed as the load FDRE cell u_usb_10g_device/u_reset_sync/g_sync_output.local_rst_reg[0] is not placed in the same (SLICE) site.
+Related violations: <none>
+
+TIMING-9#1 Warning
+Unknown CDC Logic  
+One or more asynchronous Clock Domain Crossing has been detected between 2 clock domains through a set_false_path or a set_clock_groups or set_max_delay -datapath_only constraint but no double-registers logic synchronizer has been found on the side of the capture clock. It is recommended to run report_cdc for a complete and detailed CDC coverage. Please consider using XPM_CDC to avoid Critical severities
+Related violations: <none>
+
+XDCC-4#1 Warning
+User Clock constraint overwritten with the same name  
+A new clock constraint create_clock overrides a previous user clock constraint with the same name.
+New: create_clock -period 8.000 -name rx_pma [get_pins u_usb_10g_device/u_phy/u_gt/u_gtx/RXOUTCLK] (Source: Not Available)
+Previous: create_clock -period 4.000 -name rx_pma [get_pins u_usb_10g_device/u_phy/u_gt/u_gtx/RXOUTCLK] (Source: <project>/sim/g1_tune/constraints/xc7k/usb_10g_device_int.xdc (Line: 11))
+Related violations: <none>
+
+XDCC-4#2 Warning
+User Clock constraint overwritten with the same name  
+A new clock constraint create_clock overrides a previous user clock constraint with the same name.
+New: create_clock -period 8.000 -name tx_pma [get_pins u_usb_10g_device/u_phy/u_gt/u_gtx/TXOUTCLK] (Source: Not Available)
+Previous: create_clock -period 4.000 -name tx_pma [get_pins u_usb_10g_device/u_phy/u_gt/u_gtx/TXOUTCLK] (Source: <project>/sim/g1_tune/constraints/xc7k/usb_10g_device_int.xdc (Line: 10))
+Related violations: <none>
+
+XDCC-8#1 Warning
+User Clock constraint overwritten on the same source  
+A new clock constraint create_clock overrides a previous user clock constraint defined on the same source.
+New: create_clock -period 8.000 -name rx_pma [get_pins u_usb_10g_device/u_phy/u_gt/u_gtx/RXOUTCLK] (Source: Not Available)
+Previous: create_clock -period 4.000 -name rx_pma [get_pins u_usb_10g_device/u_phy/u_gt/u_gtx/RXOUTCLK] (Source: <project>/sim/g1_tune/constraints/xc7k/usb_10g_device_int.xdc (Line: 11))
+Related violations: <none>
+
+XDCC-8#2 Warning
+User Clock constraint overwritten on the same source  
+A new clock constraint create_clock overrides a previous user clock constraint defined on the same source.
+New: create_clock -period 8.000 -name tx_pma [get_pins u_usb_10g_device/u_phy/u_gt/u_gtx/TXOUTCLK] (Source: Not Available)
+Previous: create_clock -period 4.000 -name tx_pma [get_pins u_usb_10g_device/u_phy/u_gt/u_gtx/TXOUTCLK] (Source: <project>/sim/g1_tune/constraints/xc7k/usb_10g_device_int.xdc (Line: 10))
+Related violations: <none>
+
+

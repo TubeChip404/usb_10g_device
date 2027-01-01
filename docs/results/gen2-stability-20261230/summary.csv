@@ -1,0 +1,4 @@
+session,gen,first_batch_utc8,completed_batches,verified_GiB,IN_GiB,IN_avg_MBps,IN_min_MBps,IN_max_MBps,OUT_GiB,OUT_avg_MBps,OUT_min_MBps,OUT_max_MBps,IN_error31,OUT_error31,pnp_samples,changed_or_missing,continuous_result
+gen2-stability-20261230/fix1a,2,2026-12-30T20:05:04.613+08:00,128,1024,512,888.78,888.46,889.25,512,841.77,836.88,845.88,0,0,11424,False,PASS
+gen2-stability-20261230/fix1idle,2,2026-12-30T20:26:42.836+08:00,54,160.75,80.375,888.73,886.97,888.86,80.375,841.46,831.27,845.83,0,0,2347,False,PASS
+gen2-stability-20261230/fix1b,2,2026-12-30T20:33:15.094+08:00,128,1024,512,888.88,888.58,889.21,512,843.18,838.91,846.00,0,0,11466,False,PASS

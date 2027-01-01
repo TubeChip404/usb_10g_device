@@ -1,0 +1,121 @@
+AX7325 dual-rate release checks, 2026-12-30 (UTC+8)
+Vivado 2022.2 / XSim, Windows. Offline tests only.
+
+scripts/run_sim.ps1
+[PASS] tb_usb3_reset_sync
+[PASS] tb_usb3_bulk_loopback
+[PASS] tb_usb3_units
+[PASS] tb_usb3_enum
+[PASS] tb_usb3_cdc
+[PASS] tb_usb3_ltssm
+[PASS] tb_usb3_gtx10g_init
+[PASS] tb_usb3_ssp_ltssm
+[PASS] tb_usb3_gen2_phy
+[PASS] tb_usb3_gen2_enum
+[PASS] tb_usb3_gtx10g_buf_init
+[PASS] tb_usb3_gen2_raw80
+[PASS] tb_usb3_gen2_skp80
+[PASS] tb_usb3_skp_first_error
+[PASS] tb_usb3_rec_ts2
+[PASS] tb_usb3_header_retry
+[PASS] tb_usb3_crc64
+[PASS] tb_usb3_pipe64
+[PASS] tb_usb3_wide_bulk
+[PASS] tb_usb3_stream
+[PASS] tb_usb3_stream_slow
+[PASS] tb_usb3_quad_mixed
+[PASS] tb_usb3_stream_pattern
+[PASS] tb_usb3_tx_prefix
+[PASS] tb_usb3_quad_prefix
+[PASS] tb_usb3_tx_flush
+[PASS] tb_usb3_credit
+[PASS] tb_usb3_gen1_wide
+[PASS] tb_framer64
+[PASS] tb_usb3_rx_fast_lc
+[PASS] tb_usb3_gen1_80
+[PASS] All 31 Vivado simulations passed (Gen 1 and Gen 2x1, 80-bit GTX).
+
+TX half-period 8000 ps: 65536 TSEQ sets
+checked=536930 TS1=2 TS2=2 SKP=268 errors=0
+TX half-period 8040 ps: 65536 TSEQ sets
+checked=536929 TS1=4 TS2=4 SKP=536 errors=0
+TX half-period 7995 ps: 65536 TSEQ sets
+checked=536710 TS1=6 TS2=6 SKP=804 errors=0
+checked=21751 TS1=6 TS2=6 SKP=804 errors=2
+PASS: Gen1 80-bit bridge
+The final Gen1 bridge case injects two errors and checks err_count == 2.
+
+scripts/run_sim.ps1 -SingleFile
+[PASS] tb_usb3_reset_sync
+[PASS] tb_usb3_bulk_loopback
+[PASS] tb_usb3_units
+[PASS] tb_usb3_enum
+[PASS] tb_usb3_cdc
+[PASS] tb_usb3_ltssm
+[PASS] tb_usb3_gtx10g_init
+[PASS] tb_usb3_ssp_ltssm
+[PASS] tb_usb3_gen2_phy
+[PASS] tb_usb3_gen2_enum
+[PASS] tb_usb3_gtx10g_buf_init
+[PASS] tb_usb3_gen2_raw80
+[PASS] tb_usb3_gen2_skp80
+[PASS] tb_usb3_skp_first_error
+[PASS] tb_usb3_rec_ts2
+[PASS] tb_usb3_header_retry
+[PASS] tb_usb3_crc64
+[PASS] tb_usb3_pipe64
+[PASS] tb_usb3_wide_bulk
+[PASS] tb_usb3_stream
+[PASS] tb_usb3_stream_slow
+[PASS] tb_usb3_quad_mixed
+[PASS] tb_usb3_stream_pattern
+[PASS] tb_usb3_tx_prefix
+[PASS] tb_usb3_quad_prefix
+[PASS] tb_usb3_tx_flush
+[PASS] tb_usb3_credit
+[PASS] tb_usb3_gen1_wide
+[PASS] tb_framer64
+[PASS] tb_usb3_rx_fast_lc
+[PASS] tb_usb3_gen1_80
+[PASS] All 31 Vivado simulations passed (Gen 1 and Gen 2x1, 80-bit GTX).
+
+TX half-period 8000 ps: 65536 TSEQ sets
+checked=536930 TS1=2 TS2=2 SKP=268 errors=0
+TX half-period 8040 ps: 65536 TSEQ sets
+checked=536929 TS1=4 TS2=4 SKP=536 errors=0
+TX half-period 7995 ps: 65536 TSEQ sets
+checked=536710 TS1=6 TS2=6 SKP=804 errors=0
+checked=21751 TS1=6 TS2=6 SKP=804 errors=2
+PASS: Gen1 80-bit bridge
+The final Gen1 bridge case injects two errors and checks err_count == 2.
+
+python -B -m unittest -v tb.test_winusb_bench tb.test_winusb_stream tb.test_winusb_stability
+test_corrupt_and_drain (tb.test_winusb_bench.WinUsbBenchTest) ... ok
+test_partial_event_allocation (tb.test_winusb_bench.WinUsbBenchTest) ... ok
+test_reuse_slots (tb.test_winusb_bench.WinUsbBenchTest) ... ok
+test_timeout_and_drain (tb.test_winusb_bench.WinUsbBenchTest) ... ok
+test_verify (tb.test_winusb_bench.WinUsbBenchTest) ... ok
+test_below_target (tb.test_winusb_stream.StreamTest) ... ok
+test_cross_round_discontinuity (tb.test_winusb_stream.StreamTest) ... ok
+test_gen1_stream (tb.test_winusb_stream.StreamTest) ... ok
+test_in_reopen_wrap_and_reuse (tb.test_winusb_stream.StreamTest) ... ok
+test_no_false_pass (tb.test_winusb_stream.StreamTest) ... ok
+test_out_delayed_consumption (tb.test_winusb_stream.StreamTest) ... ok
+test_rejections (tb.test_winusb_stream.StreamTest) ... ok
+test_wrong_generation_or_sticky_error (tb.test_winusb_stream.StreamTest) ... ok
+test_counter_wrap_and_mismatch (tb.test_winusb_stability.StabilityTest) ... ok
+test_plan (tb.test_winusb_stability.StabilityTest) ... ok
+test_rate_mismatch_and_reenumeration (tb.test_winusb_stability.StabilityTest) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.442s
+
+OK
+
+python -B scripts/make_clean.py (independent source copy)
+Generated single-file RTL equals the project copy, byte for byte.
+2a01588d5a05e298aea6a91938ed769308b69909e0fce1b0771e29b492042b2e  usb_10g_device_xc7k_clean.sv
+
+All 42 build input fingerprints match build-inputs.sha256.
+711e1b33e44b066352a84de14ea92d36bc2c580314d0fc62f14a00c22c755e87  usb_10g_device_xc7k_stream.bit
+4e00bea3ef1d6f7c1c2cc4157f1fe3de06b9e0c7d0dcae7c7f02c3d217e3da4c  usb_10g_device_xc7k.bit

@@ -1,0 +1,9 @@
+capture,trigger,phase,samples,states,pll_lock,phy_ready,tx_init_done,rx_init_done,rx_idle_filtered,ts1,ts2,fifo_full,rx_error_held,rx_realign,link_activity,local_recovery,rx_valid,all_SUB_words
+idle_20261230_133900_0.csv,6144,pre,6144,6:6144,6144,6144,6144,6144,0,0,0,0,6144,0,0,0,6037,870
+idle_20261230_133900_0.csv,6144,post,2048,7:2048,2048,2048,2048,2048,0,0,0,0,2048,1107,0,0,0,0
+first_error_0.csv,4096,pre,4096,6:4096,4096,4096,4096,4096,0,0,0,0,0,0,3,0,4040,0
+first_error_0.csv,4096,post,4096,6:4096,4096,4096,4096,4096,0,0,0,0,4096,0,0,0,4087,436
+first_error_1.csv,4096,pre,4096,6:4096,4096,4096,4096,4096,0,0,0,0,0,0,3,0,4041,0
+first_error_1.csv,4096,post,4096,6:4096,4096,4096,4096,4096,0,0,0,0,4096,0,0,0,4082,359
+first_error_2.csv,4096,pre,4096,6:4096,4096,4096,4096,4096,0,0,0,0,0,0,4,0,4041,0
+first_error_2.csv,4096,post,4096,6:4096,4096,4096,4096,4096,0,0,0,0,4096,0,0,0,4078,402

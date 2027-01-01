@@ -1,0 +1,20 @@
+tb_framer64 : FRAMER64 PASS packets=52 checked=2343 RXpairs=1108 TXpairStalls=267 1024B=128 contiguous TX/RX beats
+tb_usb3_wide_bulk : WIDE_BULK PASS packets=22 simultaneous_64b_cycles=122 OUT_stalls=213 TX_pair_stalls=114
+tb_usb3_pipe64 : PIPE64 PASS: 4096 pairs in 4405 clocks including interpacket gaps, 929.85 MB/s GEN2_PHY PASS
+tb_usb3_gen1_wide : ENUM PASS
+tb_usb3_crc64 : CRC64 PASS: 96 basis vectors, 4096 random cases, check value CBF43926
+tb_usb3_header_retry : HEADER_RETRY PASS
+tb_usb3_gen2_phy : GEN2_PHY PASS
+tb_usb3_rx_fast_lc : RX_FAST_LC PASS
+tb_usb3_gen2_raw80 : GEN2_RAW80 PASS: 80 offsets x 2 polarities, 146079 continuous raw words, 31680 checked payload blocks
+tb_usb3_gen2_skp80 : GEN2_SKP80 PASS: 1600 variable-length ordered sets
+tb_usb3_bulk_loopback : [PASS] Simulation completed with 0 errors.
+tb_usb3_units : UNITS PASS
+tb_usb3_ltssm : LTSSM PASS
+tb_usb3_enum : ENUM PASS
+tb_usb3_cdc : CDC PASS
+tb_usb3_ssp_ltssm : SSP_LTSSM PASS
+tb_usb3_gen2_enum : GEN2_ENUM PASS
+tb_usb3_gtx10g_init : GTX10G_INIT PASS
+tb_usb3_gtx10g_buf_init : GTX_BUF_INIT PASS
+tb_usb3_gen1_80 : PASS: Gen1 80-bit bridge

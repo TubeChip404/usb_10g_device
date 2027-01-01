@@ -1,0 +1,86 @@
+[tb_usb3_wide_bulk]
+SSP enumeration: LGOOD_15, both credit pools, PortCap, 42B BOS, address and configuration
+RX pkt=0 bytes=1024 payload_cycles=128 pairs=128 corrupt=1
+RX pkt=0 bytes=1024 payload_cycles=128 pairs=128 corrupt=0
+TX pkt=0 bytes=1024 payload_cycles=128 beats=128 pairs=128 CRC32=8327d5ea
+RX pkt=1 bytes=1024 payload_cycles=128 pairs=128 corrupt=0
+TX pkt=1 bytes=1024 payload_cycles=128 beats=128 pairs=128 CRC32=e0a2296f
+RX pkt=2 bytes=1023 payload_cycles=129 pairs=127 corrupt=0
+TX pkt=2 bytes=1023 payload_cycles=157 beats=129 pairs=127 CRC32=2db1c843
+RX pkt=3 bytes=64 payload_cycles=8 pairs=8 corrupt=0
+TX pkt=3 bytes=64 payload_cycles=10 beats=8 pairs=8 CRC32=e2c1c3b7
+RX pkt=4 bytes=1020 payload_cycles=128 pairs=127 corrupt=0
+TX pkt=4 bytes=1020 payload_cycles=156 beats=128 pairs=127 CRC32=92132a2b
+RX pkt=5 bytes=1021 payload_cycles=129 pairs=127 corrupt=0
+TX pkt=5 bytes=1021 payload_cycles=157 beats=129 pairs=127 CRC32=80e906ed
+RX pkt=6 bytes=1022 payload_cycles=129 pairs=127 corrupt=0
+TX pkt=6 bytes=1022 payload_cycles=157 beats=129 pairs=127 CRC32=14e3ec34
+RX pkt=7 bytes=1 payload_cycles=1 pairs=0 corrupt=0
+TX pkt=7 bytes=1 payload_cycles=1 beats=1 pairs=0 CRC32=09b9265b
+RX pkt=8 bytes=2 payload_cycles=1 pairs=0 corrupt=0
+TX pkt=8 bytes=2 payload_cycles=1 beats=1 pairs=0 CRC32=740b674f
+RX pkt=9 bytes=3 payload_cycles=1 pairs=0 corrupt=0
+TX pkt=9 bytes=3 payload_cycles=1 beats=1 pairs=0 CRC32=26203724
+RX pkt=10 bytes=4 payload_cycles=1 pairs=0 corrupt=0
+TX pkt=10 bytes=4 payload_cycles=1 beats=1 pairs=0 CRC32=cf1b88a6
+RX pkt=11 bytes=5 payload_cycles=2 pairs=0 corrupt=0
+TX pkt=11 bytes=5 payload_cycles=2 beats=2 pairs=0 CRC32=348e4874
+RX pkt=12 bytes=6 payload_cycles=2 pairs=0 corrupt=0
+TX pkt=12 bytes=6 payload_cycles=2 beats=2 pairs=0 CRC32=99179b41
+RX pkt=13 bytes=7 payload_cycles=2 pairs=0 corrupt=0
+TX pkt=13 bytes=7 payload_cycles=2 beats=2 pairs=0 CRC32=b71080e6
+RX pkt=14 bytes=8 payload_cycles=1 pairs=1 corrupt=0
+TX pkt=14 bytes=8 payload_cycles=1 beats=1 pairs=1 CRC32=6ff6fd15
+RX pkt=15 bytes=9 payload_cycles=2 pairs=1 corrupt=0
+TX pkt=15 bytes=9 payload_cycles=2 beats=2 pairs=1 CRC32=af4a4100
+RX pkt=16 bytes=10 payload_cycles=2 pairs=1 corrupt=0
+TX pkt=16 bytes=10 payload_cycles=2 beats=2 pairs=1 CRC32=d0378625
+RX pkt=17 bytes=11 payload_cycles=2 pairs=1 corrupt=0
+TX pkt=17 bytes=11 payload_cycles=2 beats=2 pairs=1 CRC32=9c429931
+RX pkt=18 bytes=12 payload_cycles=2 pairs=1 corrupt=0
+TX pkt=18 bytes=12 payload_cycles=4 beats=2 pairs=1 CRC32=12dd55e9
+RX pkt=19 bytes=13 payload_cycles=3 pairs=1 corrupt=0
+TX pkt=19 bytes=13 payload_cycles=3 beats=3 pairs=1 CRC32=a4053d8b
+RX pkt=20 bytes=14 payload_cycles=3 pairs=1 corrupt=0
+TX pkt=20 bytes=14 payload_cycles=3 beats=3 pairs=1 CRC32=4a639e87
+RX pkt=21 bytes=15 payload_cycles=3 pairs=1 corrupt=0
+TX pkt=21 bytes=15 payload_cycles=5 beats=3 pairs=1 CRC32=78331872
+WIDE_BULK PASS packets=22 simultaneous_64b_cycles=122 OUT_stalls=213 TX_pair_stalls=114
+
+[tb_usb3_rx_fast_lc]
+Test1: 1060 blocks in 1749 cycles at 125 MHz (10.000 Gb/s), peak input FIFO=2
+Test1: trailing LC latency=10 clocks at word 1752/4224
+Test1: checked all 4224 main data/control words, errors=0
+Test2: checked all 5 main data/control words, errors=0
+Test3: checked all 405 main data/control words, errors=0
+Test4: checked all 3960 main data/control words, errors=0
+RX_FAST_LC PASS
+
+[tb_usb3_gen1_80]
+TX half-period 8000 ps: 65536 TSEQ sets
+TX half-period 8040 ps: 65536 TSEQ sets
+TX half-period 7995 ps: 65536 TSEQ sets
+PASS: Gen1 80-bit bridge
+
+[tb_usb3_header_retry]
+hseq= 0 crc=3806 expected=3806 LCW ok=1 wait=0
+hseq= 1 crc=3806 expected=3806 LCW ok=1 wait=0
+hseq= 2 crc=3806 expected=3806 LCW ok=1 wait=0
+hseq= 3 crc=3806 expected=3806 LCW ok=1 wait=0
+hseq= 4 crc=3806 expected=3806 LCW ok=1 wait=0
+hseq= 5 crc=3806 expected=3806 LCW ok=1 wait=0
+hseq= 6 crc=a39c expected=6c4a LCW ok=1 wait=0
+hseq= 6 crc=a39c expected=a39c LCW ok=1 wait=0
+hseq= 7 crc=0f24 expected=0f24 LCW ok=1 wait=0
+hseq= 9 crc=bd1a expected=bd1a LCW ok=1 wait=0
+HEADER_RETRY PASS
+
+[tb_usb3_pipe64]
+PIPE64 PASS: 4096 pairs in 4405 clocks including interpacket gaps, 929.85 MB/s
+GEN2_PHY PASS
+
+[tb_framer64]
+FRAMER64 PASS packets=52 checked=2343 RXpairs=1108 TXpairStalls=267 1024B=128 contiguous TX/RX beats
+
+[tb_usb3_crc64]
+CRC64 PASS: 96 basis vectors, 4096 random cases, check value CBF43926

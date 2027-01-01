@@ -1,0 +1,66 @@
+--- a/rtl/common/usb3_phy.sv
++++ b/rtl/common/usb3_phy.sv
+@@ -30,7 +30,7 @@
+     parameter bit          USE_FABRIC_REFCLK = 1'b0,
+     parameter bit          USE_NORTH_REFCLK  = 1'b1,
+     parameter logic [71:0] RXCDR_CFG_GEN1    = 72'h0388008BFF40200008,
+-    parameter logic [71:0] RXCDR_CFG_GEN2    = 72'h0380008BFF10200010,
++    parameter logic [71:0] RXCDR_CFG_GEN2    = 72'h0B80008BFF10200010,
+     parameter bit          ENABLE_DFE_GEN2   = 1'b1,
+     parameter bit          WIDE_BULK         = 1'b0,
+     parameter bit          EARLY_BULK_IN     = 1'b0
+--- a/rtl/common/usb_10g_device.sv
++++ b/rtl/common/usb_10g_device.sv
+@@ -25,7 +25,7 @@
+     parameter bit          USE_FABRIC_REFCLK   = 1'b0,
+     parameter bit          USE_NORTH_REFCLK    = 1'b1,
+     parameter logic [71:0] RXCDR_CFG_GEN1      = 72'h0388008BFF40200008,
+-    parameter logic [71:0] RXCDR_CFG_GEN2      = 72'h0380008BFF10200010,
++    parameter logic [71:0] RXCDR_CFG_GEN2      = 72'h0B80008BFF10200010,
+     parameter bit          ENABLE_DFE_GEN2     = 1'b1,
+     parameter bit          WIDE_BULK           = 1'b1,
+     parameter bit          EARLY_BULK_IN       = 1'b1,
+--- a/rtl/phy/xc7k/usb3_gtx10g_init.sv
++++ b/rtl/phy/xc7k/usb3_gtx10g_init.sv
+@@ -130,7 +130,7 @@
+     // Gen 2 (10 Gbps, RXOUT_DIV=1, 128b/132b, SSC 0/-5000 ppm @ 33 kHz):
+     // Keep the AX7325 top-level baseline; idle trials did not establish a
+     // repeatable advantage for the experimental DRP 0x0AB=0x8800 setting.
+-    parameter logic [71:0] RXCDR_CFG_GEN2  = 72'h0380008BFF10200010,
++    parameter logic [71:0] RXCDR_CFG_GEN2  = 72'h0B80008BFF10200010,
+     parameter bit          ENABLE_DFE_GEN2 = 1'b1
+ ) (
+     input  wire        clk,
+--- a/rtl/phy/xc7k/usb3_gtx10g_serdes.sv
++++ b/rtl/phy/xc7k/usb3_gtx10g_serdes.sv
+@@ -25,7 +25,7 @@
+     parameter bit          USE_FABRIC_REFCLK = 1'b0,
+     parameter bit          USE_NORTH_REFCLK  = 1'b1,
+     parameter logic [71:0] RXCDR_CFG_GEN1    = 72'h0388008BFF40200008,
+-    parameter logic [71:0] RXCDR_CFG_GEN2    = 72'h0380008BFF10200010,
++    parameter logic [71:0] RXCDR_CFG_GEN2    = 72'h0B80008BFF10200010,
+     parameter bit          ENABLE_DFE_GEN2   = 1'b1
+ ) (
+     input  wire        sys_clk,
+--- a/rtl/phy/xc7k/usb_10g_device_xc7k.sv
++++ b/rtl/phy/xc7k/usb_10g_device_xc7k.sv
+@@ -32,7 +32,7 @@
+     parameter bit          USE_FABRIC_REFCLK   = 1'b0,
+     parameter bit          USE_NORTH_REFCLK    = 1'b1,
+     parameter logic [71:0] RXCDR_CFG_GEN1      = 72'h0388008BFF40200008,
+-    parameter logic [71:0] RXCDR_CFG_GEN2      = 72'h0380008BFF10200010,
++    parameter logic [71:0] RXCDR_CFG_GEN2      = 72'h0B80008BFF10200010,
+     parameter bit          ENABLE_DFE_GEN2     = 1'b1,
+     parameter bit          WIDE_BULK           = 1'b1,
+     parameter bit          EARLY_BULK_IN       = 1'b1,
+--- a/tb/tb_usb3_gtx10g_init.sv
++++ b/tb/tb_usb3_gtx10g_init.sv
+@@ -16,7 +16,7 @@
+ 
+ module tb_usb3_gtx10g_init;
+     localparam logic [71:0] CDR_G1 = 72'h0388008BFF40200008;
+-    localparam logic [71:0] CDR_G2 = 72'h0380008BFF10200010;
++    localparam logic [71:0] CDR_G2 = 72'h0B80008BFF10200010;
+ 
+     logic clk = 1'b0;
+     always #4 clk = ~clk;

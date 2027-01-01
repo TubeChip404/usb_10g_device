@@ -1,0 +1,12 @@
+Stream ctrl SHA256 BE8DBD05DB42D706B969E0F0A634ADE4D3C9D2BF439C2C3C38F970DCA410510F
+# Start of session at: Wed Dec 30 19:47:04 2026
+INFO: [Labtools 27-3164] End of startup status: HIGH
+2026-12-30T19:47:19.363 locate USB\VID_1D50&PID_605A\0001 failed (CONFIGRET 0xd)
+2026-12-30T19:47:19.786 Gen 2 flags=0xf arrival=134431048396721889
+2026-12-30T19:47:31.440 end Gen 2 flags=0xf arrival=134431048396721889
+Gen 2 source/sink: OUT consumed=0, IN generated=2048 beats
+[PASS] IN round 1/1 2048 MiB q=8 in 2.418133 s: 888.08 MB/s (verified, target 800 MB/s)
+2026-12-30T19:47:33.885 in 0 Gen 2 flags=0xf arrival=134431048396721889
+Gen 2 source/sink: OUT consumed=0, IN generated=268437504 beats
+[PASS] OUT round 1/1 2048 MiB q=8 in 2.539088 s: 845.77 MB/s (verified, target 800 MB/s)
+2026-12-30T19:47:36.446 out 0 Gen 2 flags=0xf arrival=134431048396721889

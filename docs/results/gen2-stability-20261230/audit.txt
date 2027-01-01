@@ -1,0 +1,8 @@
+fix1a
+IN 512 GiB, mean=888.78, min=888.46 MB/s
+OUT 512 GiB, mean=841.77, min=836.88 MB/s
+PASS 1 TiB, 11424 PnP samples, wall time 0:21:12.015000
+fix1b
+IN 512 GiB, mean=888.88, min=888.58 MB/s
+OUT 512 GiB, mean=843.18, min=838.91 MB/s
+PASS 1 TiB, 11466 PnP samples, wall time 0:21:10.846000

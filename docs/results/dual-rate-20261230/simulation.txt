@@ -1,0 +1,141 @@
+modular 31 XSim snapshots 34 PASS markers
+Built simulation snapshot tb_usb3_reset_sync_sim
+RESET_SYNC PASS: startup, short pulse, stopped clock, sustained loss and relock
+Built simulation snapshot tb_usb3_bulk_loopback_sim
+[PASS] Simulation completed with 0 errors.
+Built simulation snapshot tb_usb3_units_sim
+UNITS PASS
+Built simulation snapshot tb_usb3_enum_sim
+ENUM PASS
+Built simulation snapshot tb_usb3_cdc_sim
+CDC PASS
+Built simulation snapshot tb_usb3_ltssm_sim
+LTSSM PASS
+Built simulation snapshot tb_usb3_gtx10g_init_sim
+Gen 1 init done in 189 cycles, CDR=0388008bff40200008
+Gen 2 switch done in 112 cycles, CDR=0380008bff10200010
+Gen 1 fallback done in 112 cycles, CDR=0388008bff40200008
+GTX10G_INIT PASS
+Built simulation snapshot tb_usb3_ssp_ltssm_sim
+SSP_LTSSM PASS
+Built simulation snapshot tb_usb3_gen2_phy_sim
+GEN2_PHY PASS
+Built simulation snapshot tb_usb3_gen2_enum_sim
+GEN2_ENUM PASS
+Built simulation snapshot tb_usb3_gtx10g_buf_init_sim
+GTX_BUF_INIT PASS
+Built simulation snapshot tb_usb3_gen2_raw80_sim
+GEN2_RAW80 PASS: 80 offsets x 2 polarities, 146079 continuous raw words, 31680 checked payload blocks
+Built simulation snapshot tb_usb3_gen2_skp80_sim
+GEN2_SKP80 PASS: 1600 variable-length ordered sets
+Built simulation snapshot tb_usb3_skp_first_error_sim
+SKP_FIRST PASS: 2720 cases, four ILA samples, 80 offsets x 2 polarities, single-bit and negative tests
+Built simulation snapshot tb_usb3_rec_ts2_sim
+REC_TS2 PASS: normal, retry once, SDS, disabled, timeout, silent peer and hot reset
+Built simulation snapshot tb_usb3_header_retry_sim
+HEADER_RETRY PASS
+Built simulation snapshot tb_usb3_crc64_sim
+CRC128 PASS: 160 basis vectors, 4096 random cases
+CRC64 PASS: 96 basis vectors, 4096 random cases, check value CBF43926
+Built simulation snapshot tb_usb3_pipe64_sim
+PIPE64 PASS: 4096 pairs in 4345 clocks including interpacket gaps, 942.69 MB/s
+GEN2_PHY PASS
+Built simulation snapshot tb_usb3_wide_bulk_sim
+WIDE_BULK PASS packets=22 simultaneous_payload_cycles=122 OUT_stalls=218 TX_pair_stalls=116 quad_stalls=0
+Built simulation snapshot tb_usb3_stream_sim
+STREAM PASS: independent IN and OUT, 8-packet windows, EP0 status and payload checked
+Built simulation snapshot tb_usb3_stream_slow_sim
+STREAM PASS: independent IN and OUT, 8-packet windows, EP0 status and payload checked
+Built simulation snapshot tb_usb3_quad_mixed_sim
+WIDE_BULK PASS packets=22 simultaneous_payload_cycles=64 OUT_stalls=217 TX_pair_stalls=130 quad_stalls=14
+Built simulation snapshot tb_usb3_stream_pattern_sim
+STREAM_PATTERN PASS: Gen1/Gen2, MiB rollover, independent stalls, sticky data/last/keep errors
+Built simulation snapshot tb_usb3_tx_prefix_sim
+TX_PREFIX PASS: first block 139 -> 42 sys clocks, 48 continuous + 32 with 8-clock gap per mode, no underflow after Recovery
+Built simulation snapshot tb_usb3_quad_prefix_sim
+QUAD_PREFIX PASS: 76 -> 16 clocks, 2349 stalled payload cycles
+TX_PREFIX PASS: first block 76 -> 16 sys clocks, 48 continuous + 32 with 8-clock gap per mode, no underflow after Recovery
+Built simulation snapshot tb_usb3_tx_flush_sim
+TX_FLUSH PASS: 3 recoveries, stopped TX clock, 256 queued units, 262 verified blocks
+Built simulation snapshot tb_usb3_credit_sim
+CREDIT PASS 0..3 hold, initial ads, LGOOD, backpressure, expiry, rotation, short and recovery
+Built simulation snapshot tb_usb3_gen1_wide_sim
+ENUM PASS
+Built simulation snapshot tb_framer64_sim
+FRAMER64 PASS packets=52 checked=2343 RXpairs=1108 TXpairStalls=268 1024B=128 contiguous TX/RX beats
+Built simulation snapshot tb_usb3_rx_fast_lc_sim
+RX_FAST_LC PASS
+Built simulation snapshot tb_usb3_gen1_80_sim
+PASS: Gen1 80-bit bridge
+
+single file 31 XSim snapshots 34 PASS markers
+Built simulation snapshot tb_usb3_reset_sync_sim
+RESET_SYNC PASS: startup, short pulse, stopped clock, sustained loss and relock
+Built simulation snapshot tb_usb3_bulk_loopback_sim
+[PASS] Simulation completed with 0 errors.
+Built simulation snapshot tb_usb3_units_sim
+UNITS PASS
+Built simulation snapshot tb_usb3_enum_sim
+ENUM PASS
+Built simulation snapshot tb_usb3_cdc_sim
+CDC PASS
+Built simulation snapshot tb_usb3_ltssm_sim
+LTSSM PASS
+Built simulation snapshot tb_usb3_gtx10g_init_sim
+Gen 1 init done in 189 cycles, CDR=0388008bff40200008
+Gen 2 switch done in 112 cycles, CDR=0380008bff10200010
+Gen 1 fallback done in 112 cycles, CDR=0388008bff40200008
+GTX10G_INIT PASS
+Built simulation snapshot tb_usb3_ssp_ltssm_sim
+SSP_LTSSM PASS
+Built simulation snapshot tb_usb3_gen2_phy_sim
+GEN2_PHY PASS
+Built simulation snapshot tb_usb3_gen2_enum_sim
+GEN2_ENUM PASS
+Built simulation snapshot tb_usb3_gtx10g_buf_init_sim
+GTX_BUF_INIT PASS
+Built simulation snapshot tb_usb3_gen2_raw80_sim
+GEN2_RAW80 PASS: 80 offsets x 2 polarities, 146079 continuous raw words, 31680 checked payload blocks
+Built simulation snapshot tb_usb3_gen2_skp80_sim
+GEN2_SKP80 PASS: 1600 variable-length ordered sets
+Built simulation snapshot tb_usb3_skp_first_error_sim
+SKP_FIRST PASS: 2720 cases, four ILA samples, 80 offsets x 2 polarities, single-bit and negative tests
+Built simulation snapshot tb_usb3_rec_ts2_sim
+REC_TS2 PASS: normal, retry once, SDS, disabled, timeout, silent peer and hot reset
+Built simulation snapshot tb_usb3_header_retry_sim
+HEADER_RETRY PASS
+Built simulation snapshot tb_usb3_crc64_sim
+CRC128 PASS: 160 basis vectors, 4096 random cases
+CRC64 PASS: 96 basis vectors, 4096 random cases, check value CBF43926
+Built simulation snapshot tb_usb3_pipe64_sim
+PIPE64 PASS: 4096 pairs in 4345 clocks including interpacket gaps, 942.69 MB/s
+GEN2_PHY PASS
+Built simulation snapshot tb_usb3_wide_bulk_sim
+WIDE_BULK PASS packets=22 simultaneous_payload_cycles=122 OUT_stalls=218 TX_pair_stalls=116 quad_stalls=0
+Built simulation snapshot tb_usb3_stream_sim
+STREAM PASS: independent IN and OUT, 8-packet windows, EP0 status and payload checked
+Built simulation snapshot tb_usb3_stream_slow_sim
+STREAM PASS: independent IN and OUT, 8-packet windows, EP0 status and payload checked
+Built simulation snapshot tb_usb3_quad_mixed_sim
+WIDE_BULK PASS packets=22 simultaneous_payload_cycles=64 OUT_stalls=217 TX_pair_stalls=130 quad_stalls=14
+Built simulation snapshot tb_usb3_stream_pattern_sim
+STREAM_PATTERN PASS: Gen1/Gen2, MiB rollover, independent stalls, sticky data/last/keep errors
+Built simulation snapshot tb_usb3_tx_prefix_sim
+TX_PREFIX PASS: first block 139 -> 42 sys clocks, 48 continuous + 32 with 8-clock gap per mode, no underflow after Recovery
+Built simulation snapshot tb_usb3_quad_prefix_sim
+QUAD_PREFIX PASS: 76 -> 16 clocks, 2349 stalled payload cycles
+TX_PREFIX PASS: first block 76 -> 16 sys clocks, 48 continuous + 32 with 8-clock gap per mode, no underflow after Recovery
+Built simulation snapshot tb_usb3_tx_flush_sim
+TX_FLUSH PASS: 3 recoveries, stopped TX clock, 256 queued units, 262 verified blocks
+Built simulation snapshot tb_usb3_credit_sim
+CREDIT PASS 0..3 hold, initial ads, LGOOD, backpressure, expiry, rotation, short and recovery
+Built simulation snapshot tb_usb3_gen1_wide_sim
+ENUM PASS
+Built simulation snapshot tb_framer64_sim
+FRAMER64 PASS packets=52 checked=2343 RXpairs=1108 TXpairStalls=268 1024B=128 contiguous TX/RX beats
+Built simulation snapshot tb_usb3_rx_fast_lc_sim
+RX_FAST_LC PASS
+Built simulation snapshot tb_usb3_gen1_80_sim
+PASS: Gen1 80-bit bridge
+
+GTX DRP profiles on power-up, speed-up, fallback and interrupted reload passed.

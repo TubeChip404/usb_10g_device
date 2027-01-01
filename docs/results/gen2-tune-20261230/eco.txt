@@ -1,0 +1,77 @@
+w100 RXCDR_CFG=0B000023FF10400020 WNS=0.176 ns WHS=0.054 ns SHA256=2199CFE9C88DCB4C7B2898728C5C462A00BCF8DDEEA2C6A0D2B65F6D31EEE099
+w700 RXCDR_CFG=0B800023FF10400020 WNS=0.176 ns WHS=0.054 ns SHA256=DB76A62D9A437299E09604E9EE7E59B8D5078606B12FD64F0E983F9D400FE21D
+w1250 RXCDR_CFG=0B800023FF10200020 WNS=0.176 ns WHS=0.054 ns SHA256=2F58403E06806F89A2B6AB6198948C02CB2AC395FAF2BC486E419D1281DBD445
+s1040 RXCDR_CFG=0380008BFF10400010 WNS=0.176 ns WHS=0.054 ns SHA256=5FD55781A4C9C01A436D065AED2187A893167B50FDB701FD1A36C8153A2E2712
+ctrl RXCDR_CFG=0380008BFF10200010 WNS=0.176 ns WHS=0.054 ns SHA256=BE8DBD05DB42D706B969E0F0A634ADE4D3C9D2BF439C2C3C38F970DCA410510F
+
+LUTSET w100 3 32'hA9AAAAAA
+LUTSET w100 4 32'hAAA9AAAA
+LUTSET w100 5 32'hAAA5AAAA
+LUTSET w100 6 32'hAAA6AAAA
+LUTSET w100 11 32'hAA9AAAAA
+LUTSET w100 13 32'hAA9AAAAA
+LUTSET w100 15 32'hAA5AAAAA
+VALID w100 A8..AC 0x0020 0x1040 0x23FF 0x0000 0x0B
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 2 Warnings
+DONE w100
+LUTSET w700 3 32'hA9AAAAAA
+LUTSET w700 4 32'hAAA9AAAA
+LUTSET w700 5 32'hAAA5AAAA
+LUTSET w700 6 32'hAAA6AAAA
+LUTSET w700 11 32'hAA9AAAAA
+LUTSET w700 13 32'hAA9AAAAA
+LUTSET w700 15 32'hAA9AAAAA
+VALID w700 A8..AC 0x0020 0x1040 0x23FF 0x8000 0x0B
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 1 Warnings
+DONE w700
+LUTSET w1250 3 32'hA9AAAAAA
+LUTSET w1250 4 32'hAAA9AAAA
+LUTSET w1250 5 32'hAAA9AAAA
+LUTSET w1250 6 32'hAAAAAAAA
+LUTSET w1250 11 32'hAA9AAAAA
+LUTSET w1250 13 32'hAA9AAAAA
+LUTSET w1250 15 32'hAA9AAAAA
+VALID w1250 A8..AC 0x0020 0x1020 0x23FF 0x8000 0x0B
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 4 Warnings
+DONE w1250
+LUTSET s1040 3 32'hAAAAAAAA
+LUTSET s1040 4 32'hAAAAAAAA
+LUTSET s1040 5 32'hAAA6AAAA
+LUTSET s1040 6 32'hAAA6AAAA
+LUTSET s1040 11 32'hAAAAAAAA
+LUTSET s1040 13 32'hAAAAAAAA
+LUTSET s1040 15 32'hAAAAAAAA
+VALID s1040 A8..AC 0x0010 0x1040 0x8BFF 0x8000 0x03
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 20 Warnings
+DONE s1040
+LUTSET ctrl 3 32'hAAAAAAAA
+LUTSET ctrl 4 32'hAAAAAAAA
+LUTSET ctrl 5 32'hAAAAAAAA
+LUTSET ctrl 6 32'hAAAAAAAA
+LUTSET ctrl 11 32'hAAAAAAAA
+LUTSET ctrl 13 32'hAAAAAAAA
+LUTSET ctrl 15 32'hAAAAAAAA
+VALID ctrl A8..AC 0x0010 0x1020 0x8BFF 0x8000 0x03
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 28 Warnings
+DONE ctrl
+WIRES 3 {u_usb_10g_device/u_phy/u_gt/gt_drp_di[3]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[0]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[1]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[2]} u_usb_10g_device/u_phy/u_gt/g2_cdr_en_out u_usb_10g_device/u_phy/u_gt/cdr_bit3_out -> u_usb_10g_device/u_phy/u_gt/u_gtx/DRPDI[3] u_usb_10g_device/u_phy/u_gt/cdr_bit3_out
+WIRES 4 {u_usb_10g_device/u_phy/u_gt/gt_drp_di[4]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[0]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[1]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[2]} u_usb_10g_device/u_phy/u_gt/g2_cdr_en_out u_usb_10g_device/u_phy/u_gt/cdr_bit4_out -> u_usb_10g_device/u_phy/u_gt/u_gtx/DRPDI[4] u_usb_10g_device/u_phy/u_gt/cdr_bit4_out
+WIRES 5 {u_usb_10g_device/u_phy/u_gt/gt_drp_di[5]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[0]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[1]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[2]} u_usb_10g_device/u_phy/u_gt/g2_cdr_en_out u_usb_10g_device/u_phy/u_gt/cdr_bit5_out -> u_usb_10g_device/u_phy/u_gt/u_gtx/DRPDI[5] u_usb_10g_device/u_phy/u_gt/cdr_bit5_out
+WIRES 6 {u_usb_10g_device/u_phy/u_gt/gt_drp_di[6]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[0]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[1]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[2]} u_usb_10g_device/u_phy/u_gt/g2_cdr_en_out u_usb_10g_device/u_phy/u_gt/cdr_bit6_out -> u_usb_10g_device/u_phy/u_gt/u_gtx/DRPDI[6] u_usb_10g_device/u_phy/u_gt/cdr_bit6_out
+WIRES 11 {u_usb_10g_device/u_phy/u_gt/gt_drp_di[11]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[0]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[1]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[2]} u_usb_10g_device/u_phy/u_gt/g2_cdr_en_out u_usb_10g_device/u_phy/u_gt/cdr_bit11_out -> u_usb_10g_device/u_phy/u_gt/u_gtx/DRPDI[11] u_usb_10g_device/u_phy/u_gt/cdr_bit11_out
+WIRES 13 {u_usb_10g_device/u_phy/u_gt/gt_drp_di[13]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[0]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[1]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[2]} u_usb_10g_device/u_phy/u_gt/g2_cdr_en_out u_usb_10g_device/u_phy/u_gt/cdr_bit13_out -> u_usb_10g_device/u_phy/u_gt/u_gtx/DRPDI[13] u_usb_10g_device/u_phy/u_gt/cdr_bit13_out
+WIRES 15 {u_usb_10g_device/u_phy/u_gt/gt_drp_di[15]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[0]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[1]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[2]} u_usb_10g_device/u_phy/u_gt/g2_cdr_en_out u_usb_10g_device/u_phy/u_gt/cdr_bit15_out -> u_usb_10g_device/u_phy/u_gt/u_gtx/DRPDI[15] u_usb_10g_device/u_phy/u_gt/cdr_bit15_out
+WIRESEL 8'h80 {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[5]} {u_usb_10g_device/u_phy/u_gt/gt_drp_addr[7]} u_usb_10g_device/u_phy/u_gt/rate_latched_q u_usb_10g_device/u_phy/u_gt/g2_cdr_en_out
+
+Design Route Status
+                                               :      # nets :
+   ------------------------------------------- : ----------- :
+   # of logical nets.......................... :       39856 :
+       # of nets not needing routing.......... :       14147 :
+           # of internally routed nets........ :       13867 :
+           # of nets with no loads............ :         280 :
+       # of routable nets..................... :       25709 :
+           # of fully routed nets............. :       25709 :
+       # of nets with routing errors.......... :           0 :
+   ------------------------------------------- : ----------- :
+

@@ -1,0 +1,25 @@
+2026-12-30T15:32:54.279+08:00 Gen 2 device and hub arrival FILETIME (134430885855749612, 134428934707501904)
+2026-12-30T15:32:54.299+08:00 USB\ROOT_HUB30\<root-hub> port 6 flags 0xf Gen 2
+2026-12-30T15:32:54.300+08:00 Starting beat indices {'IN': 3274964992, 'OUT': 100794368}
+2026-12-30T15:32:54.300+08:00 1TiB 1 IN 8192 MiB q 8
+2026-12-30T15:33:03.976+08:00 VERIFIED IN 887.922 MB/s 100794368 53741568
+2026-12-30T15:33:03.976+08:00 1TiB 2 OUT 8192 MiB q 8
+2026-12-30T15:33:14.181+08:00 VERIFIED OUT 841.984 MB/s 1174536192 53741568
+2026-12-30T15:33:14.181+08:00 1TiB 3 IN 8192 MiB q 8
+2026-12-30T15:33:23.862+08:00 VERIFIED IN 887.431 MB/s 1174536192 1127483392
+2026-12-30T15:33:23.862+08:00 1TiB 4 OUT 8192 MiB q 8
+2026-12-30T15:33:34.069+08:00 VERIFIED OUT 841.850 MB/s 2248278016 1127483392
+2026-12-30T15:33:34.069+08:00 1TiB 5 IN 8192 MiB q 8
+2026-12-30T15:33:43.745+08:00 VERIFIED IN 888.003 MB/s 2248278016 2201225216
+2026-12-30T15:33:43.745+08:00 1TiB 6 OUT 8192 MiB q 8
+2026-12-30T15:33:53.955+08:00 VERIFIED OUT 841.803 MB/s 3322019840 2201225216
+2026-12-30T15:33:53.955+08:00 1TiB 7 IN 8192 MiB q 8
+2026-12-30T15:34:03.074+08:00 FAILED, observing PnP for two more seconds
+Traceback (most recent call last):
+  File "<project>\scripts\host_winusb_stability.py", line 158, in main
+    exercise(monitor, data)
+  File "<project>\scripts\host_winusb_stability.py", line 132, in exercise
+    expected[side], seconds = stream.transfer(dev, side == 'IN', mib, queue, expected[side], body)
+  File "<project>\scripts\host_winusb_stream.py", line 92, in transfer
+    raise OSError(c.get_last_error(), f'completion failed at MiB {n}')
+OSError: [Errno 31] completion failed at MiB 7719

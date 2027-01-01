@@ -1,0 +1,26 @@
+2026-12-30T19:31:06.728+08:00 Device/hub arrival (134431038589642519, 134428934707501904) continue-in31 False
+2026-12-30T19:31:06.729+08:00 USB\ROOT_HUB30\<hub> port 6 flags 0xf Gen 2
+2026-12-30T19:31:06.731+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 0 0 0 1 0 0 0 0
+2026-12-30T19:31:06.731+08:00 ACKs oldest first 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+2026-12-30T19:31:06.731+08:00 BEGIN part-01 verified GiB 0 expected {'IN': 0, 'OUT': 0}
+2026-12-30T19:31:06.751+08:00 USB\ROOT_HUB30\<hub> port 6 flags 0xf Gen 2
+2026-12-30T19:31:06.752+08:00 Starting beat indices {'IN': 0, 'OUT': 0}
+2026-12-30T19:31:06.752+08:00 1TiB 1 IN 8192 MiB q 8
+2026-12-30T19:31:16.410+08:00 retry unexpected_ack collision bad_hdr rx_lbad recovery rx_err idle 1078 0 4 23 806 0 0 0
+2026-12-30T19:31:16.411+08:00 ACKs oldest first 4262e4ba 4252e89b 40426c7c 4031f05d 4021743e 4010f81f 40007c3f 4010fc00
+2026-12-30T19:31:16.411+08:00 VERIFIED IN 889.524 MB/s 0 1073743872
+2026-12-30T19:31:16.411+08:00 1TiB 2 OUT 8192 MiB q 8
+2026-12-30T19:31:18.760+08:00 FAILED OSError(31, 'completion failed at MiB 1880')
+2026-12-30T19:31:18.765+08:00 STOP segment part-01 total verified GiB 8 failures 1
+Traceback (most recent call last):
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 147, in main
+    failures = run(monitor, args.output, args.continue_in31)
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 124, in run
+    raise failure
+  File "<project>\docs\results\gen2-0b-1tib-20261230\run_1tib.py", line 99, in run
+    bench.exercise(monitor, data)
+  File "<project>\scripts\host_winusb_stability.py", line 132, in exercise
+    expected[side], seconds = stream.transfer(dev, side == 'IN', mib, queue, expected[side], body)
+  File "<project>\scripts\host_winusb_stream.py", line 92, in transfer
+    raise OSError(c.get_last_error(), f'completion failed at MiB {n}')
+OSError: [Errno 31] completion failed at MiB 1880

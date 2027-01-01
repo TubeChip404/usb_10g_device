@@ -1,0 +1,165 @@
+[impl_timing_summary.rpt]
+| Design Timing Summary
+| ---------------------
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints
+      0.568        0.000                      0                30423        0.051        0.000                      0                30423        0.125        0.000                       0                 10010
+All user specified timing constraints are met.
+| Clock Summary
+| -------------
+Clock              Waveform(ns)         Period(ns)      Frequency(MHz)
+clk200_p           {0.000 2.500}        5.000           200.000
+  clk125_unbuf_w   {0.000 4.000}        8.000           125.000
+  clk_oob_unbuf_w  {0.000 32.000}       64.000          15.625
+  clkfb_unbuf_w    {0.000 5.000}        10.000          100.000
+ref125_p           {0.000 4.000}        8.000           125.000
+rx_pma             {0.000 2.000}        4.000           250.000
+  fast             {0.000 2.000}        4.000           250.000
+  fb               {0.000 2.000}        4.000           250.000
+  slow             {0.000 4.000}        8.000           125.000
+tx_pma             {0.000 2.000}        4.000           250.000
+  fast_1           {0.000 2.000}        4.000           250.000
+  fb_1             {0.000 2.000}        4.000           250.000
+  slow_1           {0.000 4.000}        8.000           125.000
+| Intra Clock Table
+| -----------------
+Clock                  WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints
+clk200_p                                                                                                                                                             1.100        0.000                       0                     1
+  clk125_unbuf_w         0.568        0.000                      0                12585        0.065        0.000                      0                12585        2.286        0.000                       0                  3945
+  clk_oob_unbuf_w                                                                                                                                                   62.462        0.000                       0                     3
+  clkfb_unbuf_w                                                                                                                                                      8.592        0.000                       0                     3
+ref125_p                                                                                                                                                             6.507        0.000                       0                     2
+rx_pma                                                                                                                                                               0.833        0.000                       0                     3
+  fast                                                                                                                                                               0.125        0.000                       0                     3
+  fb                                                                                                                                                                 2.591        0.000                       0                     3
+  slow                   0.930        0.000                      0                12786        0.085        0.000                      0                12786        0.250        0.000                       0                  4094
+tx_pma                                                                                                                                                               0.833        0.000                       0                     3
+  fast_1                                                                                                                                                             0.125        0.000                       0                     3
+  fb_1                                                                                                                                                               2.591        0.000                       0                     3
+  slow_1                 1.233        0.000                      0                 5052        0.051        0.000                      0                 5052        0.250        0.000                       0                  1944
+
+[idle_debug_timing.rpt]
+| Design Timing Summary
+| ---------------------
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints
+      0.485        0.000                      0                40625        0.022        0.000                      0                40609        0.125        0.000                       0                 15554
+All user specified timing constraints are met.
+| Clock Summary
+| -------------
+Clock                                                                                       Waveform(ns)         Period(ns)      Frequency(MHz)
+clk200_p                                                                                    {0.000 2.500}        5.000           200.000
+  clk125_unbuf_w                                                                            {0.000 4.000}        8.000           125.000
+  clk_oob_unbuf_w                                                                           {0.000 32.000}       64.000          15.625
+  clkfb_unbuf_w                                                                             {0.000 5.000}        10.000          100.000
+dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK  {0.000 16.500}       33.000          30.303
+ref125_p                                                                                    {0.000 4.000}        8.000           125.000
+rx_pma                                                                                      {0.000 2.000}        4.000           250.000
+  fast                                                                                      {0.000 2.000}        4.000           250.000
+  fb                                                                                        {0.000 2.000}        4.000           250.000
+  slow                                                                                      {0.000 4.000}        8.000           125.000
+tx_pma                                                                                      {0.000 2.000}        4.000           250.000
+  fast_1                                                                                    {0.000 2.000}        4.000           250.000
+  fb_1                                                                                      {0.000 2.000}        4.000           250.000
+  slow_1                                                                                    {0.000 4.000}        8.000           125.000
+| Intra Clock Table
+| -----------------
+Clock                                                                                           WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints
+clk200_p                                                                                                                                                                                                                                      1.100        0.000                       0                     1
+  clk125_unbuf_w                                                                                  0.845        0.000                      0                20503        0.046        0.000                      0                20503        2.286        0.000                       0                  8357
+  clk_oob_unbuf_w                                                                                                                                                                                                                            62.462        0.000                       0                     3
+  clkfb_unbuf_w                                                                                                                                                                                                                               8.592        0.000                       0                     3
+dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK       29.182        0.000                      0                  938        0.052        0.000                      0                  938       15.732        0.000                       0                   491
+ref125_p                                                                                                                                                                                                                                      6.507        0.000                       0                     2
+rx_pma                                                                                                                                                                                                                                        0.833        0.000                       0                     3
+  fast                                                                                                                                                                                                                                        0.125        0.000                       0                     3
+  fb                                                                                                                                                                                                                                          2.591        0.000                       0                     3
+  slow                                                                                            0.485        0.000                      0                13899        0.054        0.000                      0                13899        0.250        0.000                       0                  4735
+tx_pma                                                                                                                                                                                                                                        0.833        0.000                       0                     3
+  fast_1                                                                                                                                                                                                                                      0.125        0.000                       0                     3
+  fb_1                                                                                                                                                                                                                                        2.591        0.000                       0                     3
+  slow_1                                                                                          1.582        0.000                      0                 5052        0.022        0.000                      0                 5052        0.250        0.000                       0                  1944
+
+[impl_utilization.rpt]
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Tue Dec 29 20:19:45 2026
+| Design       : usb_10g_device_xc7k
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Physopt postRoute
+-------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------+-----------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|         Instance         |               Module              | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------------------+-----------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| usb_10g_device_xc7k      |                             (top) |      21746 |      21158 |     588 |    0 | 9180 |     29 |     11 |          0 |
+|   (usb_10g_device_xc7k)  |                             (top) |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|   u_usb_10g_device       |                    usb_10g_device |      21746 |      21158 |     588 |    0 | 9180 |     29 |     11 |          0 |
+|     (u_usb_10g_device)   |                    usb_10g_device |         29 |         29 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_bulk_loopback      |                usb3_bulk_loopback |         29 |         29 |       0 |    0 |   38 |      8 |      1 |          0 |
+|     u_clockgen           |                     usb3_clockgen |          1 |          1 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_device_core        |                  usb3_device_core |       3346 |       3102 |     244 |    0 | 1288 |     12 |      0 |          0 |
+|       (u_device_core)    |                  usb3_device_core |        698 |        546 |     152 |    0 |  482 |      8 |      0 |          0 |
+|       u_dpp_fifo         |                     usb3_dpp_fifo |         94 |         94 |       0 |    0 |   35 |      4 |      0 |          0 |
+|       u_ep0_rom          |                      usb3_ep0_rom |         17 |         17 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       u_link             |                         usb3_link |       2541 |       2449 |      92 |    0 |  771 |      0 |      0 |          0 |
+|     u_ep0_handler        |                  usb3_ep0_handler |         40 |         40 |       0 |    0 |   34 |      0 |      0 |          0 |
+|     u_phy                |                          usb3_phy |      18303 |      17959 |     344 |    0 | 7818 |      9 |     10 |          0 |
+|       (u_phy)            |                          usb3_phy |        113 |        113 |       0 |    0 |  100 |      0 |      0 |          0 |
+
+[impl_route_status.rpt]
+Design Route Status
+                                               :      # nets :
+   ------------------------------------------- : ----------- :
+   # of logical nets.......................... :       38223 :
+       # of nets not needing routing.......... :       13765 :
+           # of internally routed nets........ :       13551 :
+           # of nets with no loads............ :         214 :
+       # of routable nets..................... :       24458 :
+           # of fully routed nets............. :       24458 :
+       # of nets with routing errors.......... :           0 :
+   ------------------------------------------- : ----------- :
+
+
+[impl_drc.rpt]
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Tue Dec 29 20:19:53 2026
+| Design       : usb_10g_device_xc7k
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Fully Routed
+-------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: impl_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 42
++-----------+----------+----------------------------+------------+
+| Rule      | Severity | Description                | Violations |
++-----------+----------+----------------------------+------------+
+| CHECK-3   | Warning  | Report rule limit reached  | 2          |
+| REQP-1839 | Warning  | RAMB36 async control check | 20         |
+| REQP-1840 | Warning  | RAMB18 async control check | 20         |
++-----------+----------+----------------------------+------------+

@@ -1,0 +1,78 @@
+[baseline / baseline.txt]
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.848 s -> 632.86 MB/s per dir (1265.71 MB/s bidir) (verified)
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.848 s -> 633.06 MB/s per dir (1266.13 MB/s bidir) (verified)
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.848 s -> 633.41 MB/s per dir (1266.83 MB/s bidir) (verified)
+
+[prefix / perf_prefix_193253.txt]
+2026-12-29T19:32:56.4781045+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 19:32:53 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.805 s -> 667.19 MB/s per dir (1334.38 MB/s bidir) (verified)
+RuntimeError: bench 1048576B q=8: tx=TX result err=31 at chunk 246 rx=RX result err=31 at chunk 246
+2026-12-29T19:32:59.3412564+08:00 DEVPKEY_Device_IsPresent=False DEVPKEY_Device_LastArrivalDate=12/29/2026 19:32:53 DEVPKEY_Device_LastRemovalDate=12/29/2026 19:32:57 DEVPKEY_Device_ProblemCode=
+
+[prefix / perf_prefix_193325.txt]
+2026-12-29T19:33:26.5220615+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 19:33:01 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.805 s -> 667.12 MB/s per dir (1334.23 MB/s bidir) (verified)
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.804 s -> 667.82 MB/s per dir (1335.64 MB/s bidir) (verified)
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.805 s -> 667.13 MB/s per dir (1334.27 MB/s bidir) (verified)
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.213 s -> 668.29 MB/s per dir (1336.57 MB/s bidir) (verified)
+2026-12-29T19:33:33.8703401+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 19:33:01 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+
+[prefix / perf_soak_193555.txt]
+2026-12-29T19:35:56.6166254+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 19:33:01 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.215 s -> 667.93 MB/s per dir (1335.86 MB/s bidir) (verified)
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.212 s -> 668.53 MB/s per dir (1337.06 MB/s bidir) (verified)
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.213 s -> 668.34 MB/s per dir (1336.68 MB/s bidir) (verified)
+2026-12-29T19:36:07.8720178+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 19:33:01 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+
+[prefix-ila / perf_stream.log]
+WATCH 19:48:06 live=e6000000 cfg/u3/reset/rec=01000000 local/ts1/other/loss=00000000 flags=00008139 frozen=0,0,0,0,0,0,0,0,0,0,0,0 latest=1,0,1,0,1,0,1,2,3,4,5,6 phy=d2000e0f
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.804 s -> 667.80 MB/s per dir (1335.60 MB/s bidir) (verified)
+WATCH 19:48:07 live=e6000000 cfg/u3/reset/rec=00000002 local/ts1/other/loss=00020002 flags=00038139 frozen=0,0,0,0,0,0,0,0,0,0,0,0 latest=0,0,0,6,7,8,9,6,7,8,9,6 phy=52000e0f
+
+[sweep-ila / t2_meas.log]
+RuntimeError: bench 1048576B q=8: tx=TX result err=31 at chunk 57 rx=RX timeout at chunk 57/512 (wait=258)
+T2 hold=0 readback=0 resets=1 rec=1 local=1 peer=0 loss=0
+
+[sweep-ila / t2_repeat.log]
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.804 s -> 667.72 MB/s per dir (1335.44 MB/s bidir) (verified)
+T2 hold=0 readback=0 resets=0 rec=0 local=0 peer=0 loss=0
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.804 s -> 667.89 MB/s per dir (1335.77 MB/s bidir) (verified)
+T2 hold=1 readback=1 resets=0 rec=0 local=0 peer=0 loss=0
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.796 s -> 674.76 MB/s per dir (1349.52 MB/s bidir) (verified)
+T2 hold=2 readback=2 resets=0 rec=0 local=0 peer=0 loss=0
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.788 s -> 681.46 MB/s per dir (1362.93 MB/s bidir) (verified)
+T2 hold=3 readback=3 resets=0 rec=0 local=0 peer=0 loss=0
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.805 s -> 667.23 MB/s per dir (1334.45 MB/s bidir) (verified)
+T2 hold=0 readback=0 resets=0 rec=1 local=1 peer=0 loss=0
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.796 s -> 674.15 MB/s per dir (1348.31 MB/s bidir) (verified)
+T2 hold=2 readback=2 resets=0 rec=0 local=0 peer=0 loss=0
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.803 s -> 668.47 MB/s per dir (1336.95 MB/s bidir) (verified)
+T2 hold=1 readback=1 resets=0 rec=0 local=0 peer=0 loss=0
+RuntimeError: bench 1048576B q=8: tx=TX timeout at chunk 144/512 (wait=258) rx=RX result err=31 at chunk 144
+T2 hold=0 readback=0 resets=0 rec=2 local=0 peer=2 loss=0
+
+[sweep-ila / t2_long.log]
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.143 s -> 683.20 MB/s per dir (1366.40 MB/s bidir) (verified)
+T2 hold=3 readback=3 resets=0 rec=3 local=1 peer=2 loss=1
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.144 s -> 682.97 MB/s per dir (1365.95 MB/s bidir) (verified)
+T2 hold=3 readback=3 resets=0 rec=2 local=1 peer=1 loss=0
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.142 s -> 683.53 MB/s per dir (1367.07 MB/s bidir) (verified)
+T2 hold=3 readback=3 resets=0 rec=1 local=0 peer=1 loss=1
+
+[final-ila / perf_final_stream.log]
+WATCH 20:21:45 live=e6000000 cfg/u3/reset/rec=01000001 local/ts1/other/loss=00010001 flags=00038139 frozen=0,0,0,0,0,0,0,0,0,0,0,0 latest=1,0,1,2,3,4,5,6,7,8,9,6 phy=d2000e0f
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.787 s -> 682.13 MB/s per dir (1364.27 MB/s bidir) (verified)
+WATCH 20:21:46 live=e6000000 cfg/u3/reset/rec=00000000 local/ts1/other/loss=00000000 flags=00008139 frozen=0,0,0,0,0,0,0,0,0,0,0,0 latest=0,0,0,0,0,0,0,0,0,0,0,6 phy=52000e0f
+
+[final / perf_final_202225.txt]
+2026-12-29T20:22:27.8764453+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 20:22:25 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+[PASS] 1024 KB q= 8: 536.87 MB/dir in 0.788 s -> 680.93 MB/s per dir (1361.87 MB/s bidir) (verified)
+RuntimeError: bench 1048576B q=8: tx=TX result err=31 at chunk 391 rx=RX result err=31 at chunk 391
+2026-12-29T20:22:30.6692952+08:00 DEVPKEY_Device_IsPresent=False DEVPKEY_Device_LastArrivalDate=12/29/2026 20:22:25 DEVPKEY_Device_LastRemovalDate=12/29/2026 20:22:29 DEVPKEY_Device_ProblemCode=
+
+[final / perf_reload_202335.txt]
+2026-12-29T20:23:37.5850429+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 20:23:35 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.148 s -> 682.09 MB/s per dir (1364.17 MB/s bidir) (verified)
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.146 s -> 682.56 MB/s per dir (1365.12 MB/s bidir) (verified)
+[PASS] 1024 KB q= 8: 2147.48 MB/dir in 3.147 s -> 682.44 MB/s per dir (1364.88 MB/s bidir) (verified)
+2026-12-29T20:23:48.3825046+08:00 DEVPKEY_Device_IsPresent=True DEVPKEY_Device_LastArrivalDate=12/29/2026 20:23:35 DEVPKEY_Device_LastRemovalDate= DEVPKEY_Device_ProblemCode=0

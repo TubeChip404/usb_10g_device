@@ -1,0 +1,3 @@
+2026-12-30T16:16:56.158 port 6 vidpid=0000:0000 status=9 flags=0x0 arrival=missing hub=134428934707501904
+2026-12-30T16:17:09.501 port 6 vidpid=0000:0000 status=2 flags=0x1 arrival=missing hub=134428934707501904
+2026-12-30T16:17:21.335 port 6 vidpid=0000:0000 status=2 flags=0x1 arrival=missing hub=134428934707501904

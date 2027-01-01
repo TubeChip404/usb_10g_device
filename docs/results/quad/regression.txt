@@ -1,0 +1,78 @@
+XSim 2022.2 / Gen 2 source-sink / digital model only, not measured USB throughput
+
+Modular : 31/31
+tb_usb3_reset_sync : RESET_SYNC PASS: startup, short pulse, stopped clock, sustained loss and relock
+tb_usb3_bulk_loopback : [PASS] Simulation completed with 0 errors.
+tb_usb3_units : UNITS PASS
+tb_usb3_enum : ENUM PASS
+tb_usb3_cdc : CDC PASS
+tb_usb3_ltssm : LTSSM PASS
+tb_usb3_gtx10g_init : GTX10G_INIT PASS
+tb_usb3_ssp_ltssm : SSP_LTSSM PASS
+tb_usb3_gen2_phy : GEN2_PHY PASS
+tb_usb3_gen2_enum : GEN2_ENUM PASS
+tb_usb3_gtx10g_buf_init : GTX_BUF_INIT PASS
+tb_usb3_gen2_raw80 : GEN2_RAW80 PASS: 80 offsets x 2 polarities, 146079 continuous raw words, 31680 checked payload blocks
+tb_usb3_gen2_skp80 : GEN2_SKP80 PASS: 1600 variable-length ordered sets
+tb_usb3_skp_first_error : SKP_FIRST PASS: 2720 cases, four ILA samples, 80 offsets x 2 polarities, single-bit and negative tests
+tb_usb3_rec_ts2 : REC_TS2 PASS: normal, retry once, SDS, disabled, timeout, silent peer and hot reset
+tb_usb3_header_retry : HEADER_RETRY PASS
+tb_usb3_crc64 : CRC128 PASS: 160 basis vectors, 4096 random cases | CRC64 PASS: 96 basis vectors, 4096 random cases, check value CBF43926
+tb_usb3_pipe64 : PIPE64 PASS: 4096 pairs in 4345 clocks including interpacket gaps, 942.69 MB/s | GEN2_PHY PASS
+tb_usb3_wide_bulk : WIDE_BULK PASS packets=22 simultaneous_payload_cycles=122 OUT_stalls=218 TX_pair_stalls=116 quad_stalls=0
+tb_usb3_stream : TX width=128, payload stalls=0 | STREAM_MODEL packets=1024 ACK_delay=90 window_gap=12 credit_delay=90 hold=0 early=1 IN=136927 clocks (957.24 MB/s) OUT=139398 clocks (940.27 MB/s) | STREAM PASS: independent IN and OUT, 8-packet windows, EP0 status and payload checked
+tb_usb3_stream_slow : TX width=128, payload stalls=0 | STREAM_MODEL packets=1024 ACK_delay=90 window_gap=141 credit_delay=90 hold=0 early=1 IN=153350 clocks (854.72 MB/s) OUT=139398 clocks (940.27 MB/s) | STREAM PASS: independent IN and OUT, 8-packet windows, EP0 status and payload checked
+tb_usb3_quad_mixed : WIDE_BULK PASS packets=22 simultaneous_payload_cycles=64 OUT_stalls=217 TX_pair_stalls=130 quad_stalls=14
+tb_usb3_stream_pattern : STREAM_PATTERN PASS: MiB rollover, independent stalls, sticky data/last/keep errors
+tb_usb3_tx_prefix : TX_PREFIX PASS: first block 139 -> 42 sys clocks, 48 continuous + 32 with 8-clock gap per mode, no underflow after Recovery
+tb_usb3_quad_prefix : QUAD_PREFIX PASS: 76 -> 16 clocks, 2349 stalled payload cycles | TX_PREFIX PASS: first block 76 -> 16 sys clocks, 48 continuous + 32 with 8-clock gap per mode, no underflow after Recovery
+tb_usb3_tx_flush : TX_FLUSH PASS: 3 recoveries, stopped TX clock, 256 queued units, 262 verified blocks
+tb_usb3_credit : CREDIT PASS 0..3 hold, initial ads, LGOOD, backpressure, expiry, rotation, short and recovery
+tb_usb3_gen1_wide : ENUM PASS
+tb_framer64 : FRAMER64 PASS packets=52 checked=2343 RXpairs=1108 TXpairStalls=268 1024B=128 contiguous TX/RX beats
+tb_usb3_rx_fast_lc : RX_FAST_LC PASS
+tb_usb3_gen1_80 : PASS: Gen1 80-bit bridge
+
+Merged RTL : 31/31
+tb_usb3_reset_sync : RESET_SYNC PASS: startup, short pulse, stopped clock, sustained loss and relock
+tb_usb3_bulk_loopback : [PASS] Simulation completed with 0 errors.
+tb_usb3_units : UNITS PASS
+tb_usb3_enum : ENUM PASS
+tb_usb3_cdc : CDC PASS
+tb_usb3_ltssm : LTSSM PASS
+tb_usb3_gtx10g_init : GTX10G_INIT PASS
+tb_usb3_ssp_ltssm : SSP_LTSSM PASS
+tb_usb3_gen2_phy : GEN2_PHY PASS
+tb_usb3_gen2_enum : GEN2_ENUM PASS
+tb_usb3_gtx10g_buf_init : GTX_BUF_INIT PASS
+tb_usb3_gen2_raw80 : GEN2_RAW80 PASS: 80 offsets x 2 polarities, 146079 continuous raw words, 31680 checked payload blocks
+tb_usb3_gen2_skp80 : GEN2_SKP80 PASS: 1600 variable-length ordered sets
+tb_usb3_skp_first_error : SKP_FIRST PASS: 2720 cases, four ILA samples, 80 offsets x 2 polarities, single-bit and negative tests
+tb_usb3_rec_ts2 : REC_TS2 PASS: normal, retry once, SDS, disabled, timeout, silent peer and hot reset
+tb_usb3_header_retry : HEADER_RETRY PASS
+tb_usb3_crc64 : CRC128 PASS: 160 basis vectors, 4096 random cases | CRC64 PASS: 96 basis vectors, 4096 random cases, check value CBF43926
+tb_usb3_pipe64 : PIPE64 PASS: 4096 pairs in 4345 clocks including interpacket gaps, 942.69 MB/s | GEN2_PHY PASS
+tb_usb3_wide_bulk : WIDE_BULK PASS packets=22 simultaneous_payload_cycles=122 OUT_stalls=218 TX_pair_stalls=116 quad_stalls=0
+tb_usb3_stream : TX width=128, payload stalls=0 | STREAM_MODEL packets=1024 ACK_delay=90 window_gap=12 credit_delay=90 hold=0 early=1 IN=136927 clocks (957.24 MB/s) OUT=139398 clocks (940.27 MB/s) | STREAM PASS: independent IN and OUT, 8-packet windows, EP0 status and payload checked
+tb_usb3_stream_slow : TX width=128, payload stalls=0 | STREAM_MODEL packets=1024 ACK_delay=90 window_gap=141 credit_delay=90 hold=0 early=1 IN=153350 clocks (854.72 MB/s) OUT=139398 clocks (940.27 MB/s) | STREAM PASS: independent IN and OUT, 8-packet windows, EP0 status and payload checked
+tb_usb3_quad_mixed : WIDE_BULK PASS packets=22 simultaneous_payload_cycles=64 OUT_stalls=217 TX_pair_stalls=130 quad_stalls=14
+tb_usb3_stream_pattern : STREAM_PATTERN PASS: MiB rollover, independent stalls, sticky data/last/keep errors
+tb_usb3_tx_prefix : TX_PREFIX PASS: first block 139 -> 42 sys clocks, 48 continuous + 32 with 8-clock gap per mode, no underflow after Recovery
+tb_usb3_quad_prefix : QUAD_PREFIX PASS: 76 -> 16 clocks, 2349 stalled payload cycles | TX_PREFIX PASS: first block 76 -> 16 sys clocks, 48 continuous + 32 with 8-clock gap per mode, no underflow after Recovery
+tb_usb3_tx_flush : TX_FLUSH PASS: 3 recoveries, stopped TX clock, 256 queued units, 262 verified blocks
+tb_usb3_credit : CREDIT PASS 0..3 hold, initial ads, LGOOD, backpressure, expiry, rotation, short and recovery
+tb_usb3_gen1_wide : ENUM PASS
+tb_framer64 : FRAMER64 PASS packets=52 checked=2343 RXpairs=1108 TXpairStalls=268 1024B=128 contiguous TX/RX beats
+tb_usb3_rx_fast_lc : RX_FAST_LC PASS
+tb_usb3_gen1_80 : PASS: Gen1 80-bit bridge
+
+A/B, 128 packet sweeps + 1 MiB slow 64-bit control; minimum rate disabled for sweep
+TX width=64, payload stalls=0 | STREAM_MODEL packets=128 ACK_delay=90 window_gap=12 credit_delay=90 hold=0 early=1 IN=19667 clocks (833.07 MB/s) OUT=17542 clocks (933.99 MB/s)
+TX width=128, payload stalls=0 | STREAM_MODEL packets=128 ACK_delay=90 window_gap=12 credit_delay=90 hold=0 early=1 IN=17127 clocks (956.62 MB/s) OUT=17542 clocks (933.99 MB/s)
+TX width=64, payload stalls=0 | STREAM_MODEL packets=128 ACK_delay=90 window_gap=141 credit_delay=90 hold=0 early=1 IN=21737 clocks (753.74 MB/s) OUT=17542 clocks (933.99 MB/s)
+TX width=128, payload stalls=0 | STREAM_MODEL packets=128 ACK_delay=90 window_gap=141 credit_delay=90 hold=0 early=1 IN=19182 clocks (854.13 MB/s) OUT=17542 clocks (933.99 MB/s)
+TX width=64, payload stalls=0 | STREAM_MODEL packets=1024 ACK_delay=90 window_gap=141 credit_delay=90 hold=0 early=1 IN=173882 clocks (753.80 MB/s) OUT=139398 clocks (940.27 MB/s)
+TX width=128, payload stalls=0 | STREAM_MODEL packets=128 ACK_delay=90 window_gap=200 credit_delay=90 hold=0 early=1 IN=20112 clocks (814.64 MB/s) OUT=17542 clocks (933.99 MB/s)
+TX width=128, payload stalls=0 | STREAM_MODEL packets=128 ACK_delay=90 window_gap=220 credit_delay=90 hold=0 early=1 IN=20436 clocks (801.72 MB/s) OUT=17542 clocks (933.99 MB/s)
+TX width=128, payload stalls=0 | STREAM_MODEL packets=128 ACK_delay=90 window_gap=230 credit_delay=90 hold=0 early=1 IN=20603 clocks (795.22 MB/s) OUT=17542 clocks (933.99 MB/s)
+TX width=128, payload stalls=0 | STREAM_MODEL packets=128 ACK_delay=90 window_gap=260 credit_delay=90 hold=0 early=1 IN=21077 clocks (777.34 MB/s) OUT=17542 clocks (933.99 MB/s)

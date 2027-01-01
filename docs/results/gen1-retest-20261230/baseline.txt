@@ -1,0 +1,22 @@
+2026-12-30T14:40:36.075 VID:PID=1D50:605A port 2 protocols 0x4 flags 0xb SuperSpeed+ False SuperSpeed_or_higher True device_arrival 2026-12-30T14:40:33.813 hub_arrival 2026-12-28T17:02:52.703
+2026-12-30T14:40:36.075 START baseline
+2026-12-30T14:40:36.076 VID:PID=1D50:605A port 2 protocols 0x4 flags 0xb SuperSpeed+ False SuperSpeed_or_higher True device_arrival 2026-12-30T14:40:33.813 hub_arrival 2026-12-28T17:02:52.703
+2026-12-30T14:40:36.077 Gen1 B0 consumed/generated 0 2048
+2026-12-30T14:40:36.077 BEGIN 1 IN 128 MiB q= 4
+2026-12-30T14:40:36.163 FAILED baseline OSError(31, 'completion failed at MiB 29') current device arrival 2026-12-30T14:40:33.813 hub arrival 2026-12-28T17:02:52.703
+2026-12-30T14:40:36.164 LOAD FAIL ('2026-12-30T14:40:33.813', '2026-12-28T17:02:52.703')
+Traceback (most recent call last):
+  File "<project>\docs\results\gen1-retest-20261230\control.py", line 98, in <module>
+    stream()
+  File "<project>\docs\results\gen1-retest-20261230\control.py", line 81, in stream
+    raise RuntimeError('Stream control stopped')
+RuntimeError: Stream control stopped
+2026-12-30T14:40:38.173 IDLE BEGIN, handles closed ('2026-12-30T14:40:36.585', '2026-12-28T17:02:52.703')
+2026-12-30T14:41:38.188 IDLE END ('absent:13', '2026-12-28T17:02:52.703')
+Traceback (most recent call last):
+  File "<project>\docs\results\gen1-retest-20261230\control.py", line 112, in <module>
+    r.rate()
+  File "<project>\sim\g1_tune\pnp_probe.py", line 34, in rate
+    if (vid,pid)!=(0x1d50,0x605a):raise ValueError(('wrong device on port 2',vid,pid))
+ValueError: ('wrong device on port 2', 0, 0)
+2026-12-30T14:41:38.189 FAIL

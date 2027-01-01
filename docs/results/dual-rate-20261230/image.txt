@@ -1,0 +1,5 @@
+﻿SHA256 711E1B33E44B066352A84DE14EA92D36BC2C580314D0FC62F14A00C22C755E87
+# Start of session at: Wed Dec 30 15:05:35 2026
+TARGET localhost:3121/xilinx_tcf/Digilent/<cable> DEVICE xc7k325t_0 PART xc7k325t IMAGE <project>/sim/dual_rate_20261230/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit
+INFO: [Labtools 27-3164] End of startup status: HIGH
+PROGRAMMED <project>/sim/dual_rate_20261230/sim/stream_xc7k/usb_10g_device_xc7k_stream.bit

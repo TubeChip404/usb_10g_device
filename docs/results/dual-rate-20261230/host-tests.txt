@@ -1,0 +1,21 @@
+﻿test_corrupt_and_drain (test_winusb_bench.WinUsbBenchTest) ... ok
+test_partial_event_allocation (test_winusb_bench.WinUsbBenchTest) ... ok
+test_reuse_slots (test_winusb_bench.WinUsbBenchTest) ... ok
+test_timeout_and_drain (test_winusb_bench.WinUsbBenchTest) ... ok
+test_verify (test_winusb_bench.WinUsbBenchTest) ... ok
+test_counter_wrap_and_mismatch (test_winusb_stability.StabilityTest) ... ok
+test_plan (test_winusb_stability.StabilityTest) ... ok
+test_rate_mismatch_and_reenumeration (test_winusb_stability.StabilityTest) ... ok
+test_below_target (test_winusb_stream.StreamTest) ... ok
+test_cross_round_discontinuity (test_winusb_stream.StreamTest) ... ok
+test_gen1_stream (test_winusb_stream.StreamTest) ... ok
+test_in_reopen_wrap_and_reuse (test_winusb_stream.StreamTest) ... ok
+test_no_false_pass (test_winusb_stream.StreamTest) ... ok
+test_out_delayed_consumption (test_winusb_stream.StreamTest) ... ok
+test_rejections (test_winusb_stream.StreamTest) ... ok
+test_wrong_generation_or_sticky_error (test_winusb_stream.StreamTest) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.490s
+
+OK

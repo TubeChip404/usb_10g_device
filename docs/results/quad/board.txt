@@ -1,0 +1,184 @@
+AX7325 / XC7K325T / Vivado 2022.2 / WinUSB / 2026-12-30 UTC+08:00
+Volatile JTAG only. Cable serial and absolute paths omitted.
+usb_10g_device_xc7k_stream128.bit SHA256 cbc6dace8ab598784e953da22f62f78df053f3f1caaef7785ce25493cbfce07b
+Independent directions, 1 MiB/request, decimal MB/s. No automatic retries.
+
+=== Load 1 / xc7k325t_0 / End of startup status: HIGH / usb_10g_device_xc7k_stream128.bit ===
+
+--- arrival ---
+KeyName                        Data
+-------                        ----
+DEVPKEY_Device_LastArrivalDate 2026/12/30 12:53:35
+DEVPKEY_Device_LastRemovalDate
+DEVPKEY_Device_Service         WinUSB
+
+--- status ---
+WinUSB code=3; check hub or LTSSM for negotiated rate
+B0: signature matched, Gen 2 active, sticky=0, OUT consumed / IN generated (beats): (0, 2048)
+
+--- smoke ---
+2026-12-30T12:54:12.9421943+08:00
+Gen 2 source/sink: OUT consumed=0, IN generated=2048 beats
+[PASS] IN round 1/1 32 MiB q=8 in 0.038077 s: 881.22 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:54:13.0695243+08:00
+Gen 2 source/sink: OUT consumed=0, IN generated=4196352 beats
+[PASS] OUT round 1/1 32 MiB q=8 in 0.040351 s: 831.57 MB/s (verified, target 800 MB/s)
+exit=0
+
+--- sweep ---
+2026-12-30T12:54:23.1322046+08:00
+Gen 2 source/sink: OUT consumed=4194304, IN generated=4196352 beats
+[PASS] IN round 1/1 512 MiB q=4 in 0.605088 s: 887.26 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:54:23.8317907+08:00
+Gen 2 source/sink: OUT consumed=4194304, IN generated=71305216 beats
+[PASS] OUT round 1/1 512 MiB q=4 in 0.639010 s: 840.16 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:54:24.5594775+08:00
+[FAIL] WinUSB device VID_1D50&PID_605A not found
+exit=2
+
+--- failure1 ---
+2026-12-30T12:54:35.3157315+08:00
+
+KeyName                        Data
+-------                        ----
+DEVPKEY_Device_LastArrivalDate 2026/12/30 12:53:35
+DEVPKEY_Device_LastRemovalDate 2026/12/30 12:54:24
+DEVPKEY_Device_ProblemCode
+DEVPKEY_Device_IsPresent       False
+
+
+
+Name                 Status Service PNPDeviceID
+----                 ------ ------- -----------
+USB Serial Converter OK     FTDIBUS USB\VID_0403&PID_6014\[redacted]
+
+
+device status: WinUSB device VID_1D50&PID_605A not found
+
+=== Load 2 / xc7k325t_0 / End of startup status: HIGH / usb_10g_device_xc7k_stream128.bit ===
+
+--- accept2 ---
+KeyName                        Data
+-------                        ----
+DEVPKEY_Device_LastArrivalDate 2026/12/30 12:55:10
+
+
+2026-12-30T12:55:13.1327996+08:00
+Gen 2 source/sink: OUT consumed=0, IN generated=2048 beats
+[PASS] IN round 1/3 2048 MiB q=8 in 2.416630 s: 888.63 MB/s (verified, target 800 MB/s)
+[PASS] IN round 2/3 2048 MiB q=8 in 2.417512 s: 888.30 MB/s (verified, target 800 MB/s)
+[PASS] IN round 3/3 2048 MiB q=8 in 2.420140 s: 887.34 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:55:20.4789377+08:00
+Gen 2 source/sink: OUT consumed=0, IN generated=805308416 beats
+[PASS] OUT round 1/3 2048 MiB q=8 in 2.558468 s: 839.36 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 2/3 2048 MiB q=8 in 2.559696 s: 838.96 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 3/3 2048 MiB q=8 in 2.543550 s: 844.29 MB/s (verified, target 800 MB/s)
+exit=0
+
+--- after2 ---
+2026-12-30T12:55:41.9421433+08:00
+
+KeyName                        Data
+-------                        ----
+DEVPKEY_Device_LastArrivalDate 2026/12/30 12:55:10
+DEVPKEY_Device_LastRemovalDate
+DEVPKEY_Device_IsPresent       True
+
+
+Gen2 active, sticky=0, OUT consumed / IN generated (805306368, 805308416)
+
+--- sweep2 ---
+2026-12-30T12:55:55.2434663+08:00
+Gen 2 source/sink: OUT consumed=805306368, IN generated=805308416 beats
+[PASS] IN round 1/1 512 MiB q=4 in 0.604925 s: 887.50 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:55:55.9388937+08:00
+Gen 2 source/sink: OUT consumed=805306368, IN generated=872417280 beats
+[PASS] OUT round 1/1 512 MiB q=4 in 0.638550 s: 840.77 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:55:56.6662543+08:00
+Gen 2 source/sink: OUT consumed=872415232, IN generated=872417280 beats
+[PASS] IN round 1/1 512 MiB q=8 in 0.604897 s: 887.54 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:55:57.3570040+08:00
+Gen 2 source/sink: OUT consumed=872415232, IN generated=939526144 beats
+[PASS] OUT round 1/1 512 MiB q=8 in 0.639396 s: 839.65 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:55:58.0855397+08:00
+Gen 2 source/sink: OUT consumed=939524096, IN generated=939526144 beats
+[PASS] IN round 1/1 512 MiB q=16 in 0.604415 s: 888.25 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:55:58.7742774+08:00
+Gen 2 source/sink: OUT consumed=939524096, IN generated=1006635008 beats
+[PASS] OUT round 1/1 512 MiB q=16 in 0.632434 s: 848.90 MB/s (verified, target 800 MB/s)
+exit=0
+
+--- extended2 ---
+2026-12-30T12:56:12.0844461+08:00
+Gen 2 source/sink: OUT consumed=1006632960, IN generated=1006635008 beats
+[PASS] IN round 1/3 2048 MiB q=16 in 2.419470 s: 887.58 MB/s (verified, target 800 MB/s)
+[PASS] IN round 2/3 2048 MiB q=16 in 2.420382 s: 887.25 MB/s (verified, target 800 MB/s)
+[PASS] IN round 3/3 2048 MiB q=16 in 2.419459 s: 887.59 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:56:19.4497868+08:00
+Gen 2 source/sink: OUT consumed=1006632960, IN generated=1811941376 beats
+[PASS] OUT round 1/3 2048 MiB q=16 in 2.549406 s: 842.35 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 2/3 2048 MiB q=16 in 2.575001 s: 833.97 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 3/3 2048 MiB q=16 in 2.581258 s: 831.95 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:56:27.2575147+08:00
+Gen 2 source/sink: OUT consumed=1811939328, IN generated=1811941376 beats
+[PASS] IN round 1/10 2048 MiB q=8 in 2.418404 s: 887.98 MB/s (verified, target 800 MB/s)
+[PASS] IN round 2/10 2048 MiB q=8 in 2.420435 s: 887.23 MB/s (verified, target 800 MB/s)
+[PASS] IN round 3/10 2048 MiB q=8 in 2.418718 s: 887.86 MB/s (verified, target 800 MB/s)
+[PASS] IN round 4/10 2048 MiB q=8 in 2.419020 s: 887.75 MB/s (verified, target 800 MB/s)
+[PASS] IN round 5/10 2048 MiB q=8 in 2.418831 s: 887.82 MB/s (verified, target 800 MB/s)
+[PASS] IN round 6/10 2048 MiB q=8 in 2.420850 s: 887.08 MB/s (verified, target 800 MB/s)
+[PASS] IN round 7/10 2048 MiB q=8 in 2.419752 s: 887.48 MB/s (verified, target 800 MB/s)
+[PASS] IN round 8/10 2048 MiB q=8 in 2.419526 s: 887.56 MB/s (verified, target 800 MB/s)
+[PASS] IN round 9/10 2048 MiB q=8 in 2.419101 s: 887.72 MB/s (verified, target 800 MB/s)
+[PASS] IN round 10/10 2048 MiB q=8 in 2.418697 s: 887.87 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:56:51.5568985+08:00
+Gen 2 source/sink: OUT consumed=1811939328, IN generated=201328640 beats
+[PASS] OUT round 1/10 2048 MiB q=8 in 2.553610 s: 840.96 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 2/10 2048 MiB q=8 in 2.557872 s: 839.56 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 3/10 2048 MiB q=8 in 2.560585 s: 838.67 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 4/10 2048 MiB q=8 in 2.545395 s: 843.67 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 5/10 2048 MiB q=8 in 2.556096 s: 840.14 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 6/10 2048 MiB q=8 in 2.554999 s: 840.50 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 7/10 2048 MiB q=8 in 2.555736 s: 840.26 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 8/10 2048 MiB q=8 in 2.532708 s: 847.90 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 9/10 2048 MiB q=8 in 2.550017 s: 842.14 MB/s (verified, target 800 MB/s)
+[PASS] OUT round 10/10 2048 MiB q=8 in 2.565143 s: 837.18 MB/s (verified, target 800 MB/s)
+exit=0
+2026-12-30T12:57:17.2223103+08:00
+
+--- final2 ---
+2026-12-30T12:57:41.2853185+08:00
+
+KeyName                        Data
+-------                        ----
+DEVPKEY_Device_LastArrivalDate 2026/12/30 12:55:10
+DEVPKEY_Device_LastRemovalDate
+DEVPKEY_Device_IsPresent       True
+
+
+accept2 IN q 8 count 3 avg 888.09 min 887.34 max 888.63
+accept2 OUT q 8 count 3 avg 840.87 min 838.96 max 844.29
+sweep2 IN q 4 count 1 avg 887.50 min 887.50 max 887.50
+sweep2 OUT q 4 count 1 avg 840.77 min 840.77 max 840.77
+sweep2 IN q 8 count 1 avg 887.54 min 887.54 max 887.54
+sweep2 OUT q 8 count 1 avg 839.65 min 839.65 max 839.65
+sweep2 IN q 16 count 1 avg 888.25 min 888.25 max 888.25
+sweep2 OUT q 16 count 1 avg 848.90 min 848.90 max 848.90
+extended2 IN q 8 count 10 avg 887.63 min 887.08 max 887.98
+extended2 OUT q 8 count 10 avg 841.10 min 837.18 max 847.90
+extended2 IN q 16 count 3 avg 887.47 min 887.25 max 887.59
+extended2 OUT q 16 count 3 avg 836.09 min 831.95 max 842.35
+Total MiB 68608
+Gen2 active, sticky=0, OUT consumed / IN generated (201326592, 201328640)

@@ -1,0 +1,19 @@
+Windows / Python 3.10.0 / mock WinUSB, no device access
+python -m unittest -v tb.test_winusb_bench tb.test_winusb_stream
+
+test_corrupt_and_drain (tb.test_winusb_bench.WinUsbBenchTest) ... ok
+test_partial_event_allocation (tb.test_winusb_bench.WinUsbBenchTest) ... ok
+test_reuse_slots (tb.test_winusb_bench.WinUsbBenchTest) ... ok
+test_timeout_and_drain (tb.test_winusb_bench.WinUsbBenchTest) ... ok
+test_verify (tb.test_winusb_bench.WinUsbBenchTest) ... ok
+test_below_target (tb.test_winusb_stream.StreamTest) ... ok
+test_cross_round_discontinuity (tb.test_winusb_stream.StreamTest) ... ok
+test_in_reopen_wrap_and_reuse (tb.test_winusb_stream.StreamTest) ... ok
+test_no_false_pass (tb.test_winusb_stream.StreamTest) ... ok
+test_out_delayed_consumption (tb.test_winusb_stream.StreamTest) ... ok
+test_rejections (tb.test_winusb_stream.StreamTest) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.392s
+
+OK
